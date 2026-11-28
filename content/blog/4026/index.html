@@ -3,7 +3,7 @@
 == block toml
 title = "Migrating Site Addresses to Incrementing Integers"
 created = 2026-11-28T10:41:00-04:00
-status = "done"
+status = "draft"
 == endblock
 
 == block main
@@ -11,10 +11,8 @@ status = "done"
 
 ## Introduction 
 
-
-
-I spent a bunch of time over the past week 
-updating the way page addresses on this site work.
+I spent the past week updating the way this
+site's page addresses work.
 Basic information architecture 
 and tooling updates. The result ended up
 being page addresses that looked like this:
@@ -46,15 +44,15 @@ For years, I used my Grimoire to manage
 content on my site. The setup looked like this:
 
 - My Grimoire stored the contents of my 
-digital life. Notes, lists, code snippets. 
-Pretty much anything you can think of except
+digital life. Blog posts, scrach notes, references, lists, code snippets...
+Pretty much any text you can think of except
 passwords<sup>pw</sup>.
 
 - Each page of the Grimoire got its own file<sup>neo</sup>. 
 
 - All the files were stored in a single folder. 
 
-- Inside each file was an ID (e.g. __20/el/g8/9z__). 
+- Each file contained an ID (e.g. __20elg89z__). 
 
 - Files could be tagged with a __publish__ 
 keyword. Any file with the tag got turned
@@ -75,15 +73,17 @@ The setup was based off two principals:
 without having to worry about breaking links. 
 Same goes for changing the title of a page. 
 Since they were separate concerns, there was
-no need to try to change a page's address
-to match its title when there was an update. 
+no need to change a page's address whenever
+the name of its source file was tweaked. 
 
 2. Preventing issues with too many files in a folder.  
 
-    In days of old, having too many files in a single
+    In the days of old, having too many files in a single
 folder caused problems. Some tools bogged down
-when you hit a thousand or so. Splitting an initial ID
-like __20elg89z__ into pairs of characters (e.g
+when you hit a thousand or so. Given I'm north of
+3,000 posts<sup>count</sup>, that would have been an issue. 
+
+    Splitting an initial ID like __20elg89z__ into pairs of characters (e.g
 __20/el/g8/9z__) resulted in a tree of nested
 folders. No single one being in danger of 
 getting too many files in it. 
@@ -91,16 +91,64 @@ getting too many files in it.
 
 ## A New Split
 
-The ID based addresses are ugly. Especially
+ID based addresses are ugly. Especially
 when split across the folder tree that
 necessitates all the __/__ characters in them. 
 Addresses with readable words are way nicer
 to look at. For example:
 
 <pre>
-al9000.com/some-blog-post
+al9000.com/blog/some-blog-post
 </pre>
 
+Is soooo much nicer than:
+
+<pre>
+al9000.com/blog/20/el/g8/9z
+</pre>
+
+I'd totally go with them if it wasn't
+for the huge increase in effort requried
+to maintain them when titles change<sup>404</sup>. 
+
+The work I did last week was to tweak the format
+of the IDs a little so they weren't quite
+as ugly. Instead of four sets of two characters,
+I changed them to a set of three followed by a set of
+five:
+
+<pre>
+# Original Format
+al9000.com/blog/20/el/g8/9z
+
+# New Format
+al9000.com/blog/20e/lg89z
+</pre>
+
+Still ugly. But, a little less so<sup>eight</sup>. 
+
+The entire reason for having the __/__ to do
+the split is to prevent the issues with too many
+files in a folder. 
+
+Thing is, that doesn't matter anymore. At least, 
+not to me.
+
+
+## Modern Mentality
+
+Remember the part where I said there's more
+than three thousand posts in my Grimoire?
+
+Remember the part where I said that all
+the files are stored in the same folder?
+
+Yeah. That historical issue with files
+overloading a folder isn't an issue for
+anymore<sup>11k</sup>. It hasn't really been 
+for a while. I was just carrying over
+the methods I'd used in the past
+from when it was. 
 
 
 
@@ -111,34 +159,11 @@ al9000.com/some-blog-post
 
 
 
-- When files were published to the site the 
-Grimoire page ID 
-
-
-
-
-- All the pages for the Grimoire were stored
-in text files. One file per page. 
-
-- All the files 
-
-The strucutre of the
-Grimoire was as simple as could be: A single
-directory with one file per page. 
-
-Files 
 
 
 
 
 
-
-
-
-
-
-TODO: Write up the process of moving files
-to the new locations and link up the script. 
 
 == filter highlight()
 [@ rawFile(p.dir + "/redirects-output.txt") @]

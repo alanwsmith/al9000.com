@@ -95,8 +95,8 @@
   </hgroup>
 
 <h2>Introduction</h2>
-<p>I spent a bunch of time over the past week
-updating the way page addresses on this site work.
+<p>I spent the past week updating the way this
+site's page addresses work.
 Basic information architecture
 and tooling updates. The result ended up
 being page addresses that looked like this:</p>
@@ -122,8 +122,8 @@ content on my site. The setup looked like this:</p>
 <ul>
 <li>
 <p>My Grimoire stored the contents of my
-digital life. Notes, lists, code snippets.
-Pretty much anything you can think of except
+digital life. Blog posts, scrach notes, references, lists, code snippets...
+Pretty much any text you can think of except
 passwords<sup>pw</sup>.</p>
 </li>
 <li>
@@ -133,7 +133,7 @@ passwords<sup>pw</sup>.</p>
 <p>All the files were stored in a single folder.</p>
 </li>
 <li>
-<p>Inside each file was an ID (e.g. <strong>20/el/g8/9z</strong>).</p>
+<p>Each file contained an ID (e.g. <strong>20elg89z</strong>).</p>
 </li>
 <li>
 <p>Files could be tagged with a <strong>publish</strong>
@@ -154,48 +154,66 @@ the page's address on the site
 without having to worry about breaking links.
 Same goes for changing the title of a page.
 Since they were separate concerns, there was
-no need to try to change a page's address
-to match its title when there was an update.</p>
+no need to change a page's address whenever
+the name of its source file was tweaked.</p>
 </li>
 <li>
 <p>Preventing issues with too many files in a folder.</p>
-<p>In days of old, having too many files in a single
+<p>In the days of old, having too many files in a single
 folder caused problems. Some tools bogged down
-when you hit a thousand or so. Splitting an initial ID
-like <strong>20elg89z</strong> into pairs of characters (e.g
+when you hit a thousand or so. Given I'm north of
+3,000 posts<sup>count</sup>, that would have been an issue.</p>
+<p>Splitting an initial ID like <strong>20elg89z</strong> into pairs of characters (e.g
 <strong>20/el/g8/9z</strong>) resulted in a tree of nested
 folders. No single one being in danger of
 getting too many files in it.</p>
 </li>
 </ol>
 <h2>A New Split</h2>
-<p>The ID based addresses are ugly. Especially
+<p>ID based addresses are ugly. Especially
 when split across the folder tree that
 necessitates all the <strong>/</strong> characters in them.
 Addresses with readable words are way nicer
 to look at. For example:</p>
 <pre>
-al9000.com/some-blog-post
+al9000.com/blog/some-blog-post
 </pre>
-<ul>
-<li>
-<p>When files were published to the site the
-Grimoire page ID</p>
-</li>
-<li>
-<p>All the pages for the Grimoire were stored
-in text files. One file per page.</p>
-</li>
-<li>
-<p>All the files</p>
-</li>
-</ul>
-<p>The strucutre of the
-Grimoire was as simple as could be: A single
-directory with one file per page.</p>
-<p>Files</p>
-<p>TODO: Write up the process of moving files
-to the new locations and link up the script.</p>
+<p>Is soooo much nicer than:</p>
+<pre>
+al9000.com/blog/20/el/g8/9z
+</pre>
+<p>I'd totally go with them if it wasn't
+for the huge increase in effort requried
+to maintain them when titles change<sup>404</sup>.</p>
+<p>The work I did last week was to tweak the format
+of the IDs a little so they weren't quite
+as ugly. Instead of four sets of two characters,
+I changed them to a set of three followed by a set of
+five:</p>
+<pre>
+# Original Format
+al9000.com/blog/20/el/g8/9z
+
+# New Format
+al9000.com/blog/20e/lg89z
+</pre>
+<p>Still ugly. But, a little less so<sup>eight</sup>.</p>
+<p>The entire reason for having the <strong>/</strong> to do
+the split is to prevent the issues with too many
+files in a folder.</p>
+<p>Thing is, that doesn't matter anymore. At least,
+not to me.</p>
+<h2>Modern Mentality</h2>
+<p>Remember the part where I said there's more
+than three thousand posts in my Grimoire?</p>
+<p>Remember the part where I said that all
+the files are stored in the same folder?</p>
+<p>Yeah. That historical issue with files
+overloading a folder isn't an issue for
+anymore<sup>11k</sup>. It hasn't really been
+for a while. I was just carrying over
+the methods I'd used in the past
+from when it was.</p>
 <div class="highlight-wrapper"><div class="code-block numbers copy-button"><pre><span class="line-marker" data-line="1"></span><span class="text plain">[[redirects]]
 <span class="line-marker" data-line="2"></span>  from = &quot;/blog/01/mx/qf/ng/*&quot;
 <span class="line-marker" data-line="3"></span>  to = &quot;/blog/4000/:splat&quot;
