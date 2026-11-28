@@ -1,7 +1,7 @@
 == extends "/templates.inc/switches/blog.html"
 
 == block toml
-title = "Migrating Site Page to Incrementing Integers"
+title = "Migrating Site Addresses to Incrementing Integers"
 created = 2026-11-28T10:41:00-04:00
 status = "done"
 == endblock
@@ -11,27 +11,110 @@ status = "done"
 
 ## Introduction 
 
+
+
 I spent a bunch of time over the past week 
-updating the way I do IDs for blog posts on the
-site and automating file creation for making
-a new entry. 
+updating the way page addresses on this site work.
+Basic information architecture 
+and tooling updates. The result ended up
+being page addresses that looked like this:
 
-After messing with it for a bit, I've decided
-to go a different route. 
+<pre>
+al9000.com/blog/e7n/a4xdc
+al9000.com/blog/e7n/g99dc
+al9000.com/blog/hr6/n6ngx
+al9000.com/blog/j1o/ddf82
+</pre>
 
-## ID History
+After sitting with them for a few days, 
+I've decided to simplify things. They now
+look like this:
+
+<pre>
+al9000.com/blog/1
+al9000.com/blog/2
+al9000.com/blog/3
+al9000.com/blog/4
+</pre>
+
+This is the story of the change. 
+
+
+## HistorID
 
 For years, I used my Grimoire to manage
 content on my site. The setup looked like this:
 
-- Each page of the Grimoire got its own file. 
+- My Grimoire stored the contents of my 
+digital life. Notes, lists, code snippets. 
+Pretty much anything you can think of except
+passwords<sup>pw</sup>.
 
-- All the files were stored in a single 
-folder. 
+- Each page of the Grimoire got its own file<sup>neo</sup>. 
 
-- Each file included an id (e.g. __3a/ut/av/na__). 
+- All the files were stored in a single folder. 
 
-- 
+- Inside each file was an ID (e.g. __20/el/g8/9z__). 
+
+- Files could be tagged with a __publish__ 
+keyword. Any file with the tag got turned
+into a web page on the site. 
+
+
+- The Grimoire ID is what was used for
+the page's address on the site 
+(e.g. __alanwsmith.com/20/el/g8/9z/__).
+
+
+
+The setup was based off two principals:
+
+1. Not having to deal with file names.
+
+    By using IDs, I could renames files 
+without having to worry about breaking links. 
+Same goes for changing the title of a page. 
+Since they were separate concerns, there was
+no need to try to change a page's address
+to match its title when there was an update. 
+
+2. Preventing issues with too many files in a folder.  
+
+    In days of old, having too many files in a single
+folder caused problems. Some tools bogged down
+when you hit a thousand or so. Splitting an initial ID
+like __20elg89z__ into pairs of characters (e.g
+__20/el/g8/9z__) resulted in a tree of nested
+folders. No single one being in danger of 
+getting too many files in it. 
+
+
+## A New Split
+
+The ID based addresses are ugly. Especially
+when split across the folder tree that
+necessitates all the __/__ characters in them. 
+Addresses with readable words are way nicer
+to look at. For example:
+
+<pre>
+al9000.com/some-blog-post
+</pre>
+
+
+
+
+
+
+
+
+
+
+
+- When files were published to the site the 
+Grimoire page ID 
+
+
 
 
 - All the pages for the Grimoire were stored
