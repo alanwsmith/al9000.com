@@ -18,8 +18,8 @@
 
 
 <link rel="shortcut icon" href="/favicon.ico" />
-<title>Migrating Site Page to Incrementing Integers</title>
-<meta property="og:title" content="Migrating Site Page to Incrementing Integers" />
+<title>Migrating Site Addresses to Incrementing Integers</title>
+<meta property="og:title" content="Migrating Site Addresses to Incrementing Integers" />
 <meta name="description" content="the online home of alan w smith" />
 <meta property="og:description" content="the online home of alan w smith" />
 <meta property="og:type" content="article" />
@@ -89,47 +89,131 @@
 
   <hgroup class="default">
       <div class="title-wrapper">
-        <h1>Migrating Site Page to Incrementing Integers</h1>
+        <h1>Migrating Site Addresses to Incrementing Integers</h1>
       </div>
         <div class="date">November 2026</div>
   </hgroup>
 
 <h2>Introduction</h2>
-<p>I spent a bunch of time over the past week
-updating the way I do IDs for blog posts on the
-site and automating file creation for making
-a new entry.</p>
-<p>After messing with it for a bit, I've decided
-to go a different route.</p>
-<h2>ID History</h2>
+<p>I spent the past week updating the way this
+site's page addresses work.
+Basic information architecture
+and tooling updates. The result ended up
+being page addresses that looked like this:</p>
+<pre>
+al9000.com/blog/e7n/a4xdc
+al9000.com/blog/e7n/g99dc
+al9000.com/blog/hr6/n6ngx
+al9000.com/blog/j1o/ddf82
+</pre>
+<p>After sitting with them for a few days,
+I've decided to simplify things. They now
+look like this:</p>
+<pre>
+al9000.com/blog/1
+al9000.com/blog/2
+al9000.com/blog/3
+al9000.com/blog/4
+</pre>
+<p>This is the story of the change.</p>
+<h2>HistorID</h2>
 <p>For years, I used my Grimoire to manage
 content on my site. The setup looked like this:</p>
 <ul>
 <li>
-<p>Each page of the Grimoire got its own file.</p>
+<p>My Grimoire stored the contents of my
+digital life. Blog posts, scrach notes, references, lists, code snippets...
+Pretty much any text you can think of except
+passwords<sup>pw</sup>.</p>
 </li>
 <li>
-<p>All the files were stored in a single
-folder.</p>
+<p>Each page of the Grimoire got its own file<sup>neo</sup>.</p>
 </li>
 <li>
-<p>Each file included an id (e.g. <strong>3a/ut/av/na</strong>).</p>
-</li>
-<li></li>
-<li>
-<p>All the pages for the Grimoire were stored
-in text files. One file per page.</p>
+<p>All the files were stored in a single folder.</p>
 </li>
 <li>
-<p>All the files</p>
+<p>Each file contained an ID (e.g. <strong>20elg89z</strong>).</p>
+</li>
+<li>
+<p>Files could be tagged with a <strong>publish</strong>
+keyword. Any file with the tag got turned
+into a web page on the site.</p>
+</li>
+<li>
+<p>The Grimoire ID is what was used for
+the page's address on the site
+(e.g. <strong>alanwsmith.com/20/el/g8/9z/</strong>).</p>
 </li>
 </ul>
-<p>The strucutre of the
-Grimoire was as simple as could be: A single
-directory with one file per page.</p>
-<p>Files</p>
-<p>TODO: Write up the process of moving files
-to the new locations and link up the script.</p>
+<p>The setup was based off two principals:</p>
+<ol>
+<li>
+<p>Not having to deal with file names.</p>
+<p>By using IDs, I could renames files
+without having to worry about breaking links.
+Same goes for changing the title of a page.
+Since they were separate concerns, there was
+no need to change a page's address whenever
+the name of its source file was tweaked.</p>
+</li>
+<li>
+<p>Preventing issues with too many files in a folder.</p>
+<p>In the days of old, having too many files in a single
+folder caused problems. Some tools bogged down
+when you hit a thousand or so. Given I'm north of
+3,000 posts<sup>count</sup>, that would have been an issue.</p>
+<p>Splitting an initial ID like <strong>20elg89z</strong> into pairs of characters (e.g
+<strong>20/el/g8/9z</strong>) resulted in a tree of nested
+folders. No single one being in danger of
+getting too many files in it.</p>
+</li>
+</ol>
+<h2>A New Split</h2>
+<p>ID based addresses are ugly. Especially
+when split across the folder tree that
+necessitates all the <strong>/</strong> characters in them.
+Addresses with readable words are way nicer
+to look at. For example:</p>
+<pre>
+al9000.com/blog/some-blog-post
+</pre>
+<p>Is soooo much nicer than:</p>
+<pre>
+al9000.com/blog/20/el/g8/9z
+</pre>
+<p>I'd totally go with them if it wasn't
+for the huge increase in effort requried
+to maintain them when titles change<sup>404</sup>.</p>
+<p>The work I did last week was to tweak the format
+of the IDs a little so they weren't quite
+as ugly. Instead of four sets of two characters,
+I changed them to a set of three followed by a set of
+five:</p>
+<pre>
+# Original Format
+al9000.com/blog/20/el/g8/9z
+
+# New Format
+al9000.com/blog/20e/lg89z
+</pre>
+<p>Still ugly. But, a little less so<sup>eight</sup>.</p>
+<p>The entire reason for having the <strong>/</strong> to do
+the split is to prevent the issues with too many
+files in a folder.</p>
+<p>Thing is, that doesn't matter anymore. At least,
+not to me.</p>
+<h2>Modern Mentality</h2>
+<p>Remember the part where I said there's more
+than three thousand posts in my Grimoire?</p>
+<p>Remember the part where I said that all
+the files are stored in the same folder?</p>
+<p>Yeah. That historical issue with files
+overloading a folder isn't an issue for
+anymore<sup>11k</sup>. It hasn't really been
+for a while. I was just carrying over
+the methods I'd used in the past
+from when it was.</p>
 <div class="highlight-wrapper"><div class="code-block numbers copy-button"><pre><span class="line-marker" data-line="1"></span><span class="text plain">[[redirects]]
 <span class="line-marker" data-line="2"></span>  from = &quot;/blog/01/mx/qf/ng/*&quot;
 <span class="line-marker" data-line="3"></span>  to = &quot;/blog/4000/:splat&quot;
