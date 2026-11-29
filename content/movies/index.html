@@ -17,11 +17,11 @@ four stars with the following meanings.
 
 - ★★★★ - I really liked it. To the point
 where I'd happily see it again. 
-- ★★★☆ - It was fine and/or good. Time well
+- ★★★ - It was fine and/or good. Time well
 spent, but I don't need to see it again. 
-- ★★☆☆ - I didn't like it. Wish I'd spent my 
+- ★★ - I didn't like it. Wish I'd spent my 
 time doing something else. 
-- ★☆☆☆ - Avoid it like the plague.
+- ★ - Avoid it like the plague.
 
 It's worth pointing out that I'm not claiming
 how good any given movie is. The ratings
@@ -36,9 +36,20 @@ I watched them again.
 
 <style>
   .light-star {
-    color: color-mix(in srgb, currentColor 20%, transparent);
+    color: color-mix(in srgb, currentColor 0%, transparent);
   }
 
+  .three-star {
+    color: color-mix(in srgb, currentColor 50%, transparent);
+  }
+
+  .two-star {
+    color: color-mix(in srgb, currentColor 26%, transparent);
+  }
+
+  .one-star {
+    color: color-mix(in srgb, currentColor 18%, transparent);
+  }
 </style>
 
 <ul>
@@ -49,11 +60,17 @@ I watched them again.
       == if d[sub_index_file].stars == "4"
         ★★★★
       == elif d[sub_index_file].stars == "3"
-        ★★★<span class="light-star">☆</span>
+        <span class="three-star">
+<span class="light-star">☆</span>★★★
+	</span>
       == elif d[sub_index_file].stars == "2"
-        ★★<span class="light-star">☆☆</span>
+        <span class="two-star">
+<span class="light-star">☆☆</span>★★
+	</span>
       == elif d[sub_index_file].stars == "1"
-        ★<span class="light-star">☆☆☆</span>
+        <span class="one-star">
+<span class="light-star">☆☆☆</span>★
+	</span>
       == else
         <span class="light-star">TBD</span>
       == endif
@@ -75,32 +92,72 @@ I watched them again.
 
 ## To Add
 
+- Tranformers movies
 - Marvel movies
-
+- Matrix movies
 - X-Men movies
-
 - Star Wars stuff
-
 - The various Supermen
-
 - The various Batmen
-
 - The James Bonds
-
 - The Lords of the Rings
-
+- Bruce Lee movies
+- Jackie Chan movies
 - Clash of the Titans ~ 1981 ~ 4
-
 - The Odyssey ~ 2026 ~ 3
-
 - Krull ~ 1983 ~ 4
-
 - Annihilation ~ 2018 ~ 2
+- Caligula ~ 1979 ~ 2
+- How the Grinch Stole Christmas ~ 2000 ~ 3
+- Excalibur ~ 1981 ~ 3
+- Serenity ~ 2005 ~ 4
+- As Good as It Gets ~ 1997 ~ 4
+- Bedknobs and Broomsticks ~ 1971 ~ 4
+- Escape to Witch Mountain ~ 1975 ~ 4
+- The Apple Dumpling Gang ~ 1975 ~ 4
+- Supergirl ~ 1984 ~ 2
+- Dr. Dolittle
+- Brewsters Millions
+- Home Alone movies
+- Running Scared
+- The Blob
+- the rest of the Jurasic park movies
+- Star Wars Christmas Special
+- The made for TV Ewok movies
+- Old Yeller 
+- Herbie the lovebug
+- Herbie rides again
+- Cannonball run
+- Swiss Family Robinson 
+- 20,000 Leagues Under the Sea 
+- The Parent Trap 
+- Shaggy Dog
+- Harry and the Hendersons
+- Mary Poppins 
+- Flight of the Navigator
+- Splash
+- Hacksaw Ridge
+- The Addams Family 
+- Buffalo '66
+- Small Soldiers
+- Pecker
+- 200 Cigarettes
+- Sleepy Hollow
+- Monster
+- Black Snake Moan
 
 
 
-- A bunch of other stuff I'm not
-thinking of at the moment
+
+
+
+
+
+
+
+
+
+
 
 
 ## To Watch
@@ -113,6 +170,9 @@ thinking of at the moment
 
 - Goonies (feel like I'm missing a big piece of cultural history with this one)
 
+- Ghost in the Shell (the live action one. I've heard it's bad but has some great visuals)
+
+- Supergirl
 
 
 == endfilter
