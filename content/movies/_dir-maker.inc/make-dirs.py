@@ -26,6 +26,9 @@ from pathlib import Path
 # TITLE ~ YEAR
 
 raw_list = """
+"""
+
+original_raw_list = """
 Colors ~ 1988 ~ 3
 RoboCop 2 ~ 1990 ~ 2
 Ray ~ 2004 ~ 3

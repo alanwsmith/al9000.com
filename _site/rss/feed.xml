@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-11-29T17:45:38-05:00</updated>
+  <updated>2026-11-29T17:58:57-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -10,15 +10,15 @@
 
   
   <entry>
-    <title>Willow (1988)</title><link href="https://al9000.com&#x2f;movies&#x2f;_holding&#x2f;willow--1988/"/><id>urn:uuid:7fbdd86a-9837-5225-991b-c81e311dc86b</id>
+    <title>Willow (1988)</title><link href="https://al9000.com&#x2f;movies&#x2f;willow--1988/"/><id>urn:uuid:5bab6118-0944-568f-8234-bb7ceddf92e5</id>
     <updated>2026-11-28T23:21:00-05:00</updated>
     <summary><![CDATA[
 
+
+    <figure class="default"><img src="/movies/willow--1988/images/willow-poster.jpg" alt="The poster for the 1988 film Willow" /></figure>
+            
+
 <ul>
-<li>
-<p>4 out of 4 when I was a kid (3 outta 4 these days)</p>
-  <figure class="default"><img src="/movies/_holding/willow--1988/images/willow-poster.jpg" alt="The poster for the 1988 film Willow" /></figure>
-</li>
 <li>
 <p>I remember loving this when I was a kid. I
 don't think I saw it in the theater. I think it
@@ -46,7 +46,7 @@ of film has been refined and improved.</p>
 woman who started out evil but turned
 good by the end of the movie. I'm sure
 I had a crush on her.</p>
-  <figure class="default"><img src="/movies/_holding/willow--1988/images/sorsha-from-willow.jpg" alt="A woman wearing black fantasy armor and a helmet riding a horse. The background is a snowy scene" /></figure>
+  <figure class="default"><img src="/movies/willow--1988/images/sorsha-from-willow.jpg" alt="A woman wearing black fantasy armor and a helmet riding a horse. The background is a snowy scene" /></figure>
 </li>
 <li>
 <p>Warwick Davis didn't strike me as young looking
@@ -72,20 +72,10 @@ could fuck you up non-the-less.</p>
   </entry>
   
   <entry>
-    <title>Arrival (2016)</title><link href="https://al9000.com&#x2f;movies&#x2f;_holding&#x2f;arrival--2016/"/><id>urn:uuid:3acf8fc5-9f40-5d03-98b5-91c63669ecd1</id>
+    <title>Arrival (2016)</title><link href="https://al9000.com&#x2f;movies&#x2f;arrival--2016/"/><id>urn:uuid:957686e7-8bb2-510f-a3ec-5f93eb1a609a</id>
     <updated>2026-11-28T18:52:00-05:00</updated>
     <summary><![CDATA[
 
-<h2>Rating</h2>
-<ul>
-<li>
-<p>4 out of 4</p>
-</li>
-<li>
-<p>Would I watch it again? Hell yes. And I have.</p>
-</li>
-</ul>
-<h2>Notes</h2>
 <ul>
 <li>
 <p>Absolutely one of my favorite films.</p>
@@ -118,22 +108,6 @@ number in the future.</p>
 </li>
 </ul>
 </details>
-<h2>Details</h2>
-<ul>
-<li>
-<p>Released: 2016</p>
-</li>
-<li>
-<p>Watched: ???</p>
-</li>
-<li>
-<p>Directed by: Denis Villeneuve</p>
-</li>
-</ul>
-<h2>Links</h2>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Arrival_(film)">Arrival on Wikipedia</a></li>
-</ul>
 
 ]]></summary>
   </entry>
@@ -271,44 +245,11 @@ from the method.</p>
   </entry>
   
   <entry>
-    <title>Tinker Tailor Soldier Spy (2011)</title><link href="https://al9000.com&#x2f;movies&#x2f;_holding&#x2f;tinker-tailor-soldier-spy--2011/"/><id>urn:uuid:872f8e39-9c63-5eb8-a170-5e8859af9bed</id>
+    <title>Tinker Tailor Soldier Spy (2011)</title><link href="https://al9000.com&#x2f;movies&#x2f;tinker-tailor-soldier-spy--2011/"/><id>urn:uuid:a958f10a-6b88-51bd-9629-3ffa62926aaa</id>
     <updated>2026-11-27T21:22:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Rating</h2>
-<ul>
-<li>
-<p>2 out of 4 stars</p>
-</li>
-<li>
-<p>Would I watch it again? No.</p>
-<p>(Unless I read
-the book first. It feel like a film that
-would benefit greatly from knowing the
-source material.)</p>
-</li>
-</ul>
-<h2>Details</h2>
-<ul>
-<li>
-<p>Released: 2011</p>
-</li>
-<li>
-<p>Watched: Nov. 2026</p>
-</li>
-<li>
-<p>Directed by: Tomas Alfredson</p>
-</li>
-<li>
-<p>The lead is Gary Oldman.</p>
-</li>
-<li>
-<p>The rest of the cast is stellar:</p>
-<p>Benedict Cumberbatch, John Hurt,
-and Tom Hardy amoung them.</p>
-</li>
-</ul>
-<h2>Notes</h2>
 <ul>
 <li>
 <p>Recommended by a buddy as one of their favorite
@@ -348,6 +289,9 @@ how long scenes take to develop.</p>
 <li>
 <p>Overall, I just didn't get invested in
 the story.</p>
+</li>
+<li>
+<p>Stellar cast, though. For sure.</p>
 </li>
 </ul>
 <h2>Links</h2>
