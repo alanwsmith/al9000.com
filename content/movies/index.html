@@ -1,24 +1,48 @@
 == extends "/templates.inc/switches/default.html"
 
 == block toml
-title = "Movies"
+title = "Movies I've Seen"
 created = 2026-11-27T22:21:00-04:00
+flags = ["no-date"]
 == endblock 
 
 == block content 
 <ul>
     == for subfolder in foldersInFolder(dir(), full=true) 
-    <li>
-    <a href="[@ subfolder @]">
     == set sub_index_file = subfolder + "/index.html"
-    == if exists(sub_index_file)
-	[@ if(d[sub_index_file].shortTitle, d[sub_index_file].title, "Untitled Example") @]
-    == else 
-	Untitled Example
-    == endif
+    == if exists(sub_index_file) 
+    <li>
+      == if d[sub_index_file].created
+        <a href="[@ subfolder @]">
+	  [@ d[sub_index_file].title @]
 	</a>
+      == else
+	  [@ d[sub_index_file].title @]
+      == endif
     </li>
+    == endif
     == endfor
 </ul>
+
+[#
+
+## TODO
+
+- Superman (all the incantations)
+
+- James Bond (all the incantations)
+
+- Star Wars, etc...
+
+- Batman (all the incantations)
+
+- Terminator, etc...
+
+- Alien, Aliens, etc...
+
+#]
+
+
+
 == endblock
 
