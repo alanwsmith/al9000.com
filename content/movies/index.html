@@ -9,19 +9,16 @@ flags = ["no-date"]
 == block content 
 <ul>
     == for subfolder in foldersInFolder(dir(), full=true) 
-      == if subfolder != "/movies/_dir-maker.inc"
-    <li>
     == set sub_index_file = subfolder + "/index.html"
     == if exists(sub_index_file) 
+    <li>
       == if d[sub_index_file].created
         <a href="[@ subfolder @]">
 	  [@ d[sub_index_file].title @]
 	</a>
       == else
-
 	  [@ d[sub_index_file].title @]
       == endif
-    == endif
     </li>
     == endif
     == endfor
@@ -44,7 +41,6 @@ flags = ["no-date"]
 - Alien, Aliens, etc...
 
 #]
-
 
 
 
