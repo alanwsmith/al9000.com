@@ -1,0 +1,15 @@
+== extends "/templates.inc/switches/movie.html"
+
+== block toml
+title = "Inside Out 2 (2024)"
+status = "draft"
+stars = "4"
+== endblock 
+
+== block content 
+== filter md
+
+- [@ p["rating"] @] out of 4 stars
+
+== endfilter
+== endblock

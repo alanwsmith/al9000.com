@@ -1,0 +1,15 @@
+== extends "/templates.inc/switches/movie.html"
+
+== block toml
+title = "West Side Story (1961)"
+status = "draft"
+stars = "3"
+== endblock 
+
+== block content 
+== filter md
+
+- [@ p["rating"] @] out of 4 stars
+
+== endfilter
+== endblock

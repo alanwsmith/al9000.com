@@ -1,0 +1,15 @@
+== extends "/templates.inc/switches/movie.html"
+
+== block toml
+title = "L.A. Confidential (1997)"
+status = "draft"
+stars = "4"
+== endblock 
+
+== block content 
+== filter md
+
+- [@ p["rating"] @] out of 4 stars
+
+== endfilter
+== endblock

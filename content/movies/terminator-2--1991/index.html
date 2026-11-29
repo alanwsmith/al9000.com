@@ -1,0 +1,15 @@
+== extends "/templates.inc/switches/movie.html"
+
+== block toml
+title = "Terminator 2: Judgment Day (1991)"
+status = "draft"
+stars = "4"
+== endblock 
+
+== block content 
+== filter md
+
+- [@ p["rating"] @] out of 4 stars
+
+== endfilter
+== endblock

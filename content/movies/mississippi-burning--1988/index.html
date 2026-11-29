@@ -1,0 +1,15 @@
+== extends "/templates.inc/switches/movie.html"
+
+== block toml
+title = "Mississippi Burning (1988)"
+status = "draft"
+stars = "3"
+== endblock 
+
+== block content 
+== filter md
+
+- [@ p["rating"] @] out of 4 stars
+
+== endfilter
+== endblock

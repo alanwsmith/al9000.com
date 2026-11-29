@@ -1,14 +1,15 @@
 == extends "/templates.inc/switches/movie.html"
 
 == block toml
-title = "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)"
+title = "Dr. Strangelove: or| How I Learned to Stop Worrying and Love the Bomb (1964)"
 status = "draft"
+stars = "3"
 == endblock 
 
 == block content 
 == filter md
 
-- ? out of 4 stars
+- [@ p["rating"] @] out of 4 stars
 
 == endfilter
 == endblock

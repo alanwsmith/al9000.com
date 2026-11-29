@@ -3,12 +3,13 @@
 == block toml
 title = "Dodgeball: A True Underdog Story (2004)"
 status = "draft"
+stars = "2"
 == endblock 
 
 == block content 
 == filter md
 
-- ? out of 4 stars
+- [@ p["rating"] @] out of 4 stars
 
 == endfilter
 == endblock

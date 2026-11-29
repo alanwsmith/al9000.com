@@ -7,11 +7,57 @@ flags = ["no-date"]
 == endblock 
 
 == block content 
+== filter md
+## My Rating System
+
+I don't like five star ratings systems.  
+Something that's a three doesn't tell me
+if I think it's good or not. I use 
+four stars with the following meanings. 
+
+- ★★★★ - I really liked it. To the point
+where I'd happily see it again. 
+- ★★★☆ - It was fine and/or good. Time well
+spent, but I don't need to see it again. 
+- ★★☆☆ - I didn't like it. Wish I'd spent my 
+time doing something else. 
+- ★☆☆☆ - Avoid it like the plague.
+
+It's worth pointing out that I'm not claiming
+how good any given movie is. The ratings
+are about how much I enjoyed it at the time. 
+I'm sure some things wouldn't hold up if
+I watched them again. 
+
+
+## The Movies
+
+== endfilter
+
+<style>
+  .light-star {
+    color: color-mix(in srgb, currentColor 20%, transparent);
+  }
+
+</style>
+
 <ul>
     == for subfolder in foldersInFolder(dir(), full=true) 
     == set sub_index_file = subfolder + "/index.html"
     == if exists(sub_index_file) 
     <li>
+      == if d[sub_index_file].stars == "4"
+        ★★★★
+      == elif d[sub_index_file].stars == "3"
+        ★★★<span class="light-star">☆</span>
+      == elif d[sub_index_file].stars == "2"
+        ★★<span class="light-star">☆☆</span>
+      == elif d[sub_index_file].stars == "1"
+        ★<span class="light-star">☆☆☆</span>
+      == else
+        <span class="light-star">TBD</span>
+      == endif
+	|
       == if d[sub_index_file].created
         <a href="[@ subfolder @]">
 	  [@ d[sub_index_file].title @]
@@ -19,10 +65,29 @@ flags = ["no-date"]
       == else
 	  [@ d[sub_index_file].title @]
       == endif
+
     </li>
     == endif
     == endfor
 </ul>
+
+== filter md
+
+
+## To Watch
+
+- Cube (2021) - a japanese remake of the 1997 film.
+
+- Pan's Labyrinth (2006)
+
+- The Dark Crystal (I don't think I ever saw it)
+
+- Goonies (feel like I'm missing a big piece of cultural history with this one)
+
+
+== endfilter
+
+
 
 [#
 
@@ -39,6 +104,8 @@ flags = ["no-date"]
 - Terminator, etc...
 
 - Alien, Aliens, etc...
+
+- The Lord of the Rings stuff. 
 
 #]
 

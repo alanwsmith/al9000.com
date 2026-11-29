@@ -3,12 +3,13 @@
 == block toml
 title = "Vacation (1983)"
 status = "draft"
+stars = "3"
 == endblock 
 
 == block content 
 == filter md
 
-- ? out of 4 stars
+- [@ p["rating"] @] out of 4 stars
 
 == endfilter
 == endblock
