@@ -1,10 +1,34 @@
 #!/usr/bin/env python3
 
+# This is the script that built
+# out the original directires
+# and stub files for the first
+# run at the movie list.
+#
+# Keeping it around to make it easier
+# to make new entires if there's
+# a bunch of them. (Eventually, might
+# make this an elisp thing, but that's
+# sometime in the future.
+#
+# Note that the directories have two
+# dashes separating the title and
+# the year
+
+
 import re
 from pprint import pprint
 from pathlib import Path
 
+
+# The format for the list is:
+#
+# TITLE ~ YEAR
+
 raw_list = """
+"""
+
+original_raw_list = """
 Star Trek: The Motion Picture ~ 1979
 Star Trek II: The Wrath of Khan ~ 1982
 Star Trek III: The Search for Spock ~ 1984
@@ -418,6 +442,8 @@ Glass ~ 2019
 In the Line of Fire ~ 1993 
 Charlie and the Chocolate Factory ~ 1964
 The Nightmare Before Christmas ~ 1993
+
+
 """
 
 class Movie():
@@ -433,7 +459,7 @@ class Movie():
 
     def dir(self):
         return f"""{re.sub(r"[^A-Za-z0-9]+", "-",
-                      re.sub(r"!|'|\.", "", self.title().strip().split(":")[0].lower()))}-{self.year()}"""
+                      re.sub(r"!|'|\.", "", self.title().strip().split(":")[0].lower()))}--{self.year()}"""
 
                       
 
@@ -480,10 +506,4 @@ if __name__ == "__main__":
     movies = get_movies()
     make_dirs(movies)
     make_files(movies)
-
-
-    
-    
-    
-
 
