@@ -2,12 +2,141 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-11-28T16:48:22-05:00</updated>
+  <updated>2026-11-29T10:18:56-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
   <id>urn:uuid:39128ebc-da76-4085-a176-9e52ca29bddc</id>
 
+  
+  <entry>
+    <title>Willow (1988)</title><link href="https://al9000.com&#x2f;movies&#x2f;willow/"/><id>urn:uuid:627466d1-7d21-5a43-a30e-217582853b22</id>
+    <updated>2026-11-28T23:21:00-05:00</updated>
+    <summary><![CDATA[
+
+<ul>
+<li>
+<p>4 out of 4 when I was a kid (3 outta 4 these days)</p>
+  <figure class="default"><img src="/movies/willow/images/willow-poster.jpg" alt="The poster for the 1988 film Willow" /></figure>
+</li>
+<li>
+<p>I remember loving this when I was a kid. I
+don't think I saw it in the theater. I think it
+was a Sunday Night Movie thing. So, probably saw
+it in a year after release. I would have
+been 13. Perfect age for the story.</p>
+</li>
+<li>
+<p>Just saw a youtube first-time-watching/react
+video of the film. It holds up pretty well
+considering it's almost 40 yeras old. The
+effects were solid back in the day. Even though
+they leave a lot to be desired now, they
+don't look half bad. It was a fun to revisit
+the film through the reactor's eyes.</p>
+</li>
+<li>
+<p>The costumes don't look nearly as weathered
+and lived in as they would today. It's
+a reminder of how much the visual language
+of film has been refined and improved.</p>
+</li>
+<li>
+<p>I'd forgotten about Sorsha, the leading
+woman who started out evil but turned
+good by the end of the movie. I'm sure
+I had a crush on her.</p>
+  <figure class="default"><img src="/movies/willow/images/sorsha-from-willow.jpg" alt="A woman wearing black fantasy armor and a helmet riding a horse. The background is a snowy scene" /></figure>
+</li>
+<li>
+<p>Warwick Davis didn't strike me as young looking
+when I was a kid. He certinaly does now. Which is fair,
+given he was 17 during filming.</p>
+</li>
+<li>
+<p>I've yet to see something with Val Kilmer where
+he's not great.</p>
+</li>
+<li>
+<p>I read Shadow Moon at some point. It's the sequel to the movie.
+It came out in 1995 and I probably read it close to then.
+One thing it explained is that the tiny little &quot;brownies&quot; from
+the universe could put their life energy into arrows that
+they shot. So, they could actually fuck you up if
+they wanted to. At a cost to their health, but they
+could fuck you up non-the-less.</p>
+</li>
+</ul>
+
+]]></summary>
+  </entry>
+  
+  <entry>
+    <title>Arrival (2016)</title><link href="https://al9000.com&#x2f;movies&#x2f;arrival/"/><id>urn:uuid:4068c4d9-036c-5f2a-8d19-fc12d1b5efbd</id>
+    <updated>2026-11-28T18:52:00-05:00</updated>
+    <summary><![CDATA[
+
+<h2>Rating</h2>
+<ul>
+<li>
+<p>4 out of 4</p>
+</li>
+<li>
+<p>Would I watch it again? Hell yes. And I have.</p>
+</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>
+<p>Absolutely one of my favorite films.</p>
+</li>
+<li>
+<p>It's been years between when I first saw the
+film and I'm writing this. I wish
+I had a clearer memory of the experience.
+Even though I don't remember the details,
+I remember the feelings and they were
+wonderful.</p>
+</li>
+</ul>
+<details><summary>Spoilers</summary>
+<ul>
+<li>
+<p>As a lover of language, playing with the
+way words change your brain is so great. And
+the movie take that it rewires your brain
+so you can see through time (or, see time
+in a way that lets you pull information from
+the future into the present) is dope.</p>
+</li>
+<li>
+<p>I largely don't care about time paradoxes in
+movies as long as the story's good. Arrival's
+story was so good I didn't even clock the
+paradox of getting the generals phone
+number in the future.</p>
+</li>
+</ul>
+</details>
+<h2>Details</h2>
+<ul>
+<li>
+<p>Released: 2016</p>
+</li>
+<li>
+<p>Watched: ???</p>
+</li>
+<li>
+<p>Directed by: Denis Villeneuve</p>
+</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Arrival_(film)">Arrival on Wikipedia</a></li>
+</ul>
+
+]]></summary>
+  </entry>
   
   <entry>
     <title>Remove the Beginning of an Absolute Path to Make a Relative Path</title><link href="https://al9000.com&#x2f;python&#x2f;3/"/><id>urn:uuid:c00ba170-b585-5fe3-894e-2573448d6e04</id>
@@ -142,7 +271,7 @@ from the method.</p>
   </entry>
   
   <entry>
-    <title>Tinker Tailor Soldier Spy [no spoilers]</title><link href="https://al9000.com&#x2f;movies&#x2f;tinker-tailor-soldier-spy/"/><id>urn:uuid:c4c30168-e8f4-5af0-a20d-ff3afae50877</id>
+    <title>Tinker Tailor Soldier Spy (2011)</title><link href="https://al9000.com&#x2f;movies&#x2f;tinker-tailor-soldier-spy/"/><id>urn:uuid:c4c30168-e8f4-5af0-a20d-ff3afae50877</id>
     <updated>2026-11-27T21:22:00-05:00</updated>
     <summary><![CDATA[
 
