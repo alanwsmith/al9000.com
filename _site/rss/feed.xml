@@ -2,12 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-02T08:16:49-05:00</updated>
+  <updated>2026-12-03T01:23:27-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
   <id>urn:uuid:39128ebc-da76-4085-a176-9e52ca29bddc</id>
 
+  
+  <entry>
+    <title>Musical Reality in the World of AI</title><link href="https://al9000.com&#x2f;blog&#x2f;4028/"/><id>urn:uuid:e00bc1ff-75ff-5eaa-828e-13a6ae055262</id>
+    <updated>2026-12-03T00:06:00-05:00</updated>
+    <summary><![CDATA[
+<p>This is fucked.</p>
+<p>Some portion of this video is AI<sup>drums</sup>.</p>
+<p><youtube-player :video="drjltnetKtQ"></youtube-player></p>
+<p>The fucked part is that it might be 100% AI.</p>
+<p>The more fucked part is how hard it is to tell.</p>
+<p>We know that there's definietly AI music being
+produce and videos along with it. I haven't
+really seen them, but caught this one
+where I guy I've seen a few times before is
+talking about it.</p>
+<p><youtube-player :video="vc7mSwev-M0"></youtube-player></p>
+<p>The wild thing from the video is that there
+are now channel with AI generated... (not
+people... character I guess?) that are
+reacting to other peoples videos including
+the videos of AI generated music.</p>
+<p>Fucking oroborous for real.</p>
+<p>The desire to get back on my photo project
+where I go out  into the world and
+take portrais is increasing every day.
+Partially, that's a reaction to
+all the AI overwhelm.</p>
+<p>-a</p>
+<div class="end-of-line"></div>
+<h2>Footnotes</h2>
+<ul>
+<li>
+<p>Watch the drums in the video as the most
+obvious give away. They change between
+scenes.</p>
+<p>There's been no response to queries to the
+channel about if it's AI. Or, more to the
+point, to what degree it is. But,
+the comments make it pretty clear.</p>
+</li>
+</ul>
+
+
+]]></summary>
+  </entry>
   
   <entry>
     <title>Video Tabs - Dec. 2, 2026</title><link href="https://al9000.com&#x2f;blog&#x2f;4027/"/><id>urn:uuid:73ceb1a5-b5df-520b-93cb-4cd4c4637304</id>
@@ -2713,6 +2758,7 @@ let it get too sideways.</p>
     <link rel="stylesheet" href="/styles/main.css" />
 
     <script src="&#x2f;scripts.raw&#x2f;bitty&#x2f;bitty-9.0.0-beta1.source.js" type="module"></script>
+    
 
 
 
@@ -4497,6 +4543,7 @@ the timestamps I use look like this:</li>
     <link rel="stylesheet" href="/styles/main.css" />
 
     <script src="&#x2f;scripts.raw&#x2f;bitty&#x2f;bitty-9.0.0-beta1.source.js" type="module"></script>
+    
 
 
 
@@ -8891,6 +8938,7 @@ with a bunch of random characters.</p>
     <link rel="stylesheet" href="/styles/main.css" />
 
     <script src="&#x2f;scripts.raw&#x2f;bitty&#x2f;bitty-9.0.0-beta1.source.js" type="module"></script>
+    
 
 
 
