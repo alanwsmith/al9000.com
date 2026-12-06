@@ -1,0 +1,201 @@
+== extends "/templates.inc/switches/blog.html"
+
+== block toml
+title = "Sans AI - An Attempting to Prevent AI Scraping with a Font"
+created = 2026-12-06T09:12:00-04:00
+status = "done"
+== endblock
+
+== block main
+== filter md
+
+<blockquote>
+TL;DR
+
+[Sans AI](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai) is a font pitched[@ footnote("pitch") @] as being
+able to stop AI from scraping your content. 
+There's a chance it might work in the short term. 
+But, it should in no way be relied on
+to protect your work. 
+
+Aside from being unreliable, 
+it also destroys accessibility of
+assistive tech like screen readers.
+</blockquote>
+
+
+## Shuffle Up and Text
+
+Folks at RMIT[@ footnote("rmit") @] have taken a swing
+at preventing AI scraping with a font. 
+The approach works like this:
+
+1. Write your text
+2. Copy it with their plugin
+3. Paste the copied text on your web page
+4. Embed the Sans AI font on your
+site so the text displays properly
+
+The copy/paste process obfuscates
+the text in a way that's designed 
+to make it harder to scrape while
+remaining readable on the page. 
+For example, here's a behind
+the scenes peek at what
+"the quick brown fox" looks like
+after the copy/paste:
+
+![text on a gray background with a bunch of snippets like '<0x2066>' with regular letters interspersed.](images/sans-ai-font-example-1.png)
+
+Here's the snippet rendered in the browser 
+where it becomes readable again:
+
+> ⁦‮е‌h⁠⁣‍t‬⁩ ⁦‮і͏u⁠⁣q‬⁩⁠⁦‮k‍‍͏с‬⁩ ⁦‮n͏w‌о‌‌r⁠‌b‬⁩ ⁦‮х⁣‌͏о͏f‬⁩
+
+
+If you do the copy/paste dance again, things get
+reshuffles into a different order.
+
+![Another version of the text with different scrambling characters](images/sans-ai-font-example-2.png)
+  
+The idea being that since the same input 
+produces different output each time it's 
+generated that bots won't be able to 
+ingest it with generic parsers. 
+  
+
+## Wait, what?
+
+Here's the thing. The instructions 
+say you have to embed the Sans AI font
+on a page in order to read text from
+the plugin. But, I haven't done that.
+The text you're reading is using 
+my default font. 
+  
+Embedding the Sans AI font isn't necessary
+because the scrambling is done using 
+standard formatting mechanisms (i.e. 
+`<Ox2066>` and friends). 
+They're invisible 
+commands to the browser to change
+the reading direction of text[@ footnote("ltr") @]. 
+Collectively, they provide the browser
+with instructions to unshuffle the
+text so it displays in the right order.  
+    
+
+## Security Through Obscurity Ain't
+    
+Full credit to the Sans AI folks for
+coming up with an interesting idea. 
+But,
+
+> **Do not rely on this to 
+protect your work from AI**. 
+
+While it's possible the obfuscation technique 
+will throw off some bots, there are
+two reasons not to rely on it:
+
+1. The technique uses the same
+built-in tools that output
+text for every web page. I'd be shocked
+if AI models didn't already include
+the capability to parse the 
+directional changes. 
+
+2. Even if the technique works now, as soon
+as AI companies become aware of the
+technique they'll make updates
+to defeat it. 
+ 
+    
+## Keep it Secret 
+    
+If you absolutely need to keep your
+content out of AI models, the best you 
+can do is to never publish it 
+on the internet. In fact, don't even
+type it into a computer[@ footnote("time") @]. 
+
+Baring that, you enter the world of
+the security/accessibility spectrum[@ footnote("pass") @]. 
+The more you lock things down to
+foil scrapers, the more effort it'll 
+require for your human audience to 
+be able to read it. 
+
+-a 
+
+
+<div class="end-of-line"></div>
+
+## References
+
+- The [Sans AI font](https://www.publicletters.co/index.php?page=sans-ai)
+page from [Public Letters](https://www.publicletters.co).
+
+    Turns out the Sans AI plugin is free, but the
+font itself is not. Of course, that doesn't really
+matter since you don't actually need the font 
+for the plugin to do its thing. Something
+that was not at all clear to me until I 
+started digging into this. 
+
+
+## Endnotes
+
+- The obfuscation approach kills the accessibility
+of content. For example, if you play the
+text through a screen reader it comes
+out as gibberish. 
+
+
+
+
+## Footnotes
+
+[@ footref("pitch") @] To be fair, the [Sans AI page](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai) has 
+language that alludes to the fact
+it can't totally prevent bots from 
+scraping content. But, the page opens with:
+
+> Every day, AI crawlers scrape billions of pages of writing from the internet, taking human ideas and words the second they are published, without consent. What if there was a simple way to stop it?
+
+The implication being that using the font 
+will completely stop the bots. 
+
+
+[@ footref("rmit") @] [RMIT University](https://www.rmit.edu.au/) - 
+"an international university of technology, design and enterprise"
+I hadn't heard of it until today, but seems cool. 
+
+[@ footref("ltr") @] Specifically, the values are invisible 
+[Unicode](https://en.wikipedia.org/wiki/Unicode) characters:
+
+- [0x200c - Zero Width Non-Joiner Unicode Character](https://www.unicodecharacter.org/u+200c)
+- [0x202e - Right-to-Left Override Unicode Character](https://www.unicodecharacter.org/u+202e) - 
+This one is fun because the character is on the page so everything is actually 
+reversed. 
+- [0x2060 - Word Joiner Unicode Character](https://www.unicodecharacter.org/u+2060)
+- [0x2066 - Left-to-Right Isolate Unicode Character](https://www.unicodecharacter.org/u+2066)
+- [0x2069 - Pop Directional Isolate Unicode Character](https://www.unicodecharacter.org/u+2069)
+
+
+[@ footref("time") @] If you've installed any AI software
+it's only a matter of time until is ingests everything 
+it can. Assuming it's not doing that already. Even if 
+you haven't installed AI software, it's only a matter of time
+until the major operating systems slurp stuff
+into their own models. [Windows is doing it already](https://www.microsoft.com/en-gb/windows/ai-features).
+
+
+[@ footref("pass") @] Locking content behind passwords is 
+one option. But, passwords can leak. You could use
+[public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography)
+but keys can leak as well. 
+
+
+== endfilter
+== endblock

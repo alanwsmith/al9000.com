@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/main.css" />
+
+    <script src="&#x2f;scripts.raw&#x2f;bitty&#x2f;bitty-9.0.0-beta1.source.js" type="module"></script>
+    
+
+
+
+
+
+
+
+
+
+
+
+<link rel="shortcut icon" href="/favicon.ico" />
+<title>Sans AI - An Attempting to Prevent AI Scraping with a Font</title>
+<meta property="og:title" content="Sans AI - An Attempting to Prevent AI Scraping with a Font" />
+<meta name="description" content="the online home of alan w smith" />
+<meta property="og:description" content="the online home of alan w smith" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https:&#x2f;&#x2f;al9000.com&#x2f;blog&#x2f;4029/
+" />
+<meta property="og:image" content="https:&#x2f;&#x2f;al9000.com/og-image.jpg" />
+<link rel="apple-touch-icon" sizes="180x180" href="&#x2f;favicons/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="&#x2f;favicons/favicon-16x16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="&#x2f;favicons/favicon-32x32.png" />
+<link rel="manifest" href="&#x2f;favicons/site.webmanifest" />
+<link rel="mask-icon" href="&#x2f;favicons/safari-pinned-tab.svg" color="#5bbad5" />
+<link rel="alternate" type="application/atom+xml" title="al9000.com" href="/rss/feed.xml" />
+<link
+  rel="site.standard.publication"
+  href="at://did:plc:hehia4csii5iipebsgolxxal/site.standard.publication&#x2f;3mp5l453r552a"
+/>
+
+
+
+
+    
+    
+    
+    
+
+    
+
+
+    <style>
+    </style>
+    
+  </head>
+  <body class="page">
+<noscript>
+  <p>
+    NOTE: Some pages on this site rely on JavaScript. 
+    It's not currently available in your
+    browser/reader. Depending on the page,
+    some or all of the content may not
+    work correctly without it. 
+  </p>
+
+</noscript>
+
+    <div class="payload">
+      <header class="default-wrapper xlarge-bottom-margin xlarge-bottom-padding small-font-size">
+<noscript>
+  <p>
+    NOTE: This site use JavaScript which appears to be turned off. 
+    Some content will be fine, but some things won't work.
+  </p>
+
+</noscript>
+  <div class="top-nav">
+    <a href="/">home</a>
+    <a href="/tools">tools</a>
+    <a href="/rss/">rss</a> ~
+    <a href="https://bittyjs.com/">bitty</a> ~
+    <a href="https://neodoc.style/">neodoc</a>
+  </div>
+
+
+</header>
+
+
+<main class="default default-wrapper default-flow">
+
+  <hgroup class="default">
+      <div class="title-wrapper">
+        <h1>Sans AI - An Attempting to Prevent AI Scraping with a Font</h1>
+      </div>
+        <div class="date">December 2026</div>
+  </hgroup>
+
+<blockquote>
+TL;DR
+<p><a href="https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai">Sans AI</a> is a font pitched<sup class="footnote-link"><a id="fn-pitch-body" href="#fn-pitch">pitch</a></sup> as being
+able to stop AI from scraping your content.
+There's a chance it might work in the short term.
+But, it should in no way be relied on
+to protect your work.</p>
+<p>Aside from being unreliable,
+it also destroys accessibility of
+assistive tech like screen readers.</p>
+</blockquote>
+<h2>Shuffle Up and Text</h2>
+<p>Folks at RMIT<sup class="footnote-link"><a id="fn-rmit-body" href="#fn-rmit">rmit</a></sup> have taken a swing
+at preventing AI scraping with a font.
+The approach works like this:</p>
+<ol>
+<li>Write your text</li>
+<li>Copy it with their plugin</li>
+<li>Paste the copied text on your web page</li>
+<li>Embed the Sans AI font on your
+site so the text displays properly</li>
+</ol>
+<p>The copy/paste process obfuscates
+the text in a way that's designed
+to make it harder to scrape while
+remaining readable on the page.
+For example, here's a behind
+the scenes peek at what
+&quot;the quick brown fox&quot; looks like
+after the copy/paste:</p>
+<p><img src="images/sans-ai-font-example-1.png" alt="text on a gray background with a bunch of snippets like '&lt;0x2066&gt;' with regular letters interspersed." /></p>
+<p>Here's the snippet rendered in the browser
+where it becomes readable again:</p>
+<blockquote>
+<p>⁦‮е‌h⁠⁣‍t‬⁩ ⁦‮і͏u⁠⁣q‬⁩⁠⁦‮k‍‍͏с‬⁩ ⁦‮n͏w‌о‌‌r⁠‌b‬⁩ ⁦‮х⁣‌͏о͏f‬⁩</p>
+</blockquote>
+<p>If you do the copy/paste dance again, things get
+reshuffles into a different order.</p>
+<p><img src="images/sans-ai-font-example-2.png" alt="Another version of the text with different scrambling characters" /></p>
+<p>The idea being that since the same input
+produces different output each time it's
+generated that bots won't be able to
+ingest it with generic parsers.</p>
+<h2>Wait, what?</h2>
+<p>Here's the thing. The instructions
+say you have to embed the Sans AI font
+on a page in order to read text from
+the plugin. But, I haven't done that.
+The text you're reading is using
+my default font.</p>
+<p>Embedding the Sans AI font isn't necessary
+because the scrambling is done using
+standard formatting mechanisms (i.e.
+<code>&lt;Ox2066&gt;</code> and friends).
+They're invisible
+commands to the browser to change
+the reading direction of text<sup class="footnote-link"><a id="fn-ltr-body" href="#fn-ltr">ltr</a></sup>.
+Collectively, they provide the browser
+with instructions to unshuffle the
+text so it displays in the right order.</p>
+<h2>Security Through Obscurity Ain't</h2>
+<p>Full credit to the Sans AI folks for
+coming up with an interesting idea.
+But,</p>
+<blockquote>
+<p><strong>Do not rely on this to
+protect your work from AI</strong>.</p>
+</blockquote>
+<p>While it's possible the obfuscation technique
+will throw off some bots, there are
+two reasons not to rely on it:</p>
+<ol>
+<li>
+<p>The technique uses the same
+built-in tools that output
+text for every web page. I'd be shocked
+if AI models didn't already include
+the capability to parse the
+directional changes.</p>
+</li>
+<li>
+<p>Even if the technique works now, as soon
+as AI companies become aware of the
+technique they'll make updates
+to defeat it.</p>
+</li>
+</ol>
+<h2>Keep it Secret</h2>
+<p>If you absolutely need to keep your
+content out of AI models, the best you
+can do is to never publish it
+on the internet. In fact, don't even
+type it into a computer<sup class="footnote-link"><a id="fn-time-body" href="#fn-time">time</a></sup>.</p>
+<p>Baring that, you enter the world of
+the security/accessibility spectrum<sup class="footnote-link"><a id="fn-pass-body" href="#fn-pass">pass</a></sup>.
+The more you lock things down to
+foil scrapers, the more effort it'll
+require for your human audience to
+be able to read it.</p>
+<p>-a</p>
+<div class="end-of-line"></div>
+<h2>References</h2>
+<ul>
+<li>
+<p>The <a href="https://www.publicletters.co/index.php?page=sans-ai">Sans AI font</a>
+page from <a href="https://www.publicletters.co">Public Letters</a>.</p>
+<p>Turns out the Sans AI plugin is free, but the
+font itself is not. Of course, that doesn't really
+matter since you don't actually need the font
+for the plugin to do its thing. Something
+that was not at all clear to me until I
+started digging into this.</p>
+</li>
+</ul>
+<h2>Endnotes</h2>
+<ul>
+<li>
+<p>The obfuscation approach kills the accessibility
+of content. For example, if you play the
+text through a screen reader it comes
+out as gibberish.</p>
+</li>
+</ul>
+<h2>Footnotes</h2>
+<p><a id="fn-pitch" href="#fn-pitch-body" class="footnote-ref">pitch</a> To be fair, the <a href="https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai">Sans AI page</a> has
+language that alludes to the fact
+it can't totally prevent bots from
+scraping content. But, the page opens with:</p>
+<blockquote>
+<p>Every day, AI crawlers scrape billions of pages of writing from the internet, taking human ideas and words the second they are published, without consent. What if there was a simple way to stop it?</p>
+</blockquote>
+<p>The implication being that using the font
+will completely stop the bots.</p>
+<p><a id="fn-rmit" href="#fn-rmit-body" class="footnote-ref">rmit</a> <a href="https://www.rmit.edu.au/">RMIT University</a> -
+&quot;an international university of technology, design and enterprise&quot;
+I hadn't heard of it until today, but seems cool.</p>
+<p><a id="fn-ltr" href="#fn-ltr-body" class="footnote-ref">ltr</a> Specifically, the values are invisible
+<a href="https://en.wikipedia.org/wiki/Unicode">Unicode</a> characters:</p>
+<ul>
+<li>
+<p><a href="https://www.unicodecharacter.org/u+200c">0x200c - Zero Width Non-Joiner Unicode Character</a></p>
+</li>
+<li>
+<p><a href="https://www.unicodecharacter.org/u+202e">0x202e - Right-to-Left Override Unicode Character</a> -
+This one is fun because the character is on the page so everything is actually
+reversed.</p>
+</li>
+<li>
+<p><a href="https://www.unicodecharacter.org/u+2060">0x2060 - Word Joiner Unicode Character</a></p>
+</li>
+<li>
+<p><a href="https://www.unicodecharacter.org/u+2066">0x2066 - Left-to-Right Isolate Unicode Character</a></p>
+</li>
+<li>
+<p><a href="https://www.unicodecharacter.org/u+2069">0x2069 - Pop Directional Isolate Unicode Character</a></p>
+</li>
+</ul>
+<p><a id="fn-time" href="#fn-time-body" class="footnote-ref">time</a> If you've installed any AI software
+it's only a matter of time until is ingests everything
+it can. Assuming it's not doing that already. Even if
+you haven't installed AI software, it's only a matter of time
+until the major operating systems slurp stuff
+into their own models. <a href="https://www.microsoft.com/en-gb/windows/ai-features">Windows is doing it already</a>.</p>
+<p><a id="fn-pass" href="#fn-pass-body" class="footnote-ref">pass</a> Locking content behind passwords is
+one option. But, passwords can leak. You could use
+<a href="https://en.wikipedia.org/wiki/Public-key_cryptography">public-key cryptography</a>
+but keys can leak as well.</p>
+
+
+<div class="end-of-line"></div>
+
+
+
+</main>
+
+<footer class="default">
+  <div>
+    from <a href="https://bsky.app/profile/al9000.com">alan w smith</a>
+  </div>
+  <div>
+    who also makes <a href="https://bittyjs.com">bitty</a>
+  </div>
+  <div>
+    and designed <a href="https://neodoc.style">neodoc</a>
+  </div>
+
+      
+  <div>
+    <button
+      class="default-wrapper text-align-center faded-base-color"
+      data-s="copyElement"
+      style="opacity: 0.20; padding-bottom: 0.3rem;"
+    >
+      <span>
+      id = "01/nh/aq/s0"
+      </span>
+    </button>
+  </div>
+      
+</footer>
+
+
+    </div>
+
+
+    <div class="templates" hidden>
+      <bitty-9 data-connect="/bits/default.js"></bitty-9>
+      <script type="module" src="/bits/components.js"></script>
+
+
+
+    </div>
+  </body>
+</html>
