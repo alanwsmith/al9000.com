@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-06T12:21:25-05:00</updated>
+  <updated>2026-12-06T14:48:36-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -129,6 +129,17 @@ started digging into this.</p>
 </ul>
 <h2>Endnotes</h2>
 <ul>
+<li>
+<p>See also: <a href="https://xogium.me/sans-ai-reads-fine-to-ai">Sans AI reads fine to AI. It doesn't read at all to me</a> from
+<a href="https://xogium.me/">The Inclusive Lens</a>
+for a different set of tests
+the reach the same conclusion.</p>
+<p>It also mentions other fonts that
+attempt to do the same thing:
+<a href="https://shieldfont.org/">ShieldFont</a>,
+<a href="https://www.mixfont.com/ghost-font">Ghost Font</a> (warning, lots of motion on this page),
+and <a href="https://www.dezeen.com/2026/07/31/decoy-font-ai-mixfont/">Decoy Font</a>.</p>
+</li>
 <li>
 <p>The obfuscation approach kills the accessibility
 of content. For example, if you play the
