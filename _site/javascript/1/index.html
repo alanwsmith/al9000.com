@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/main.css" />
+
+    <script src="&#x2f;scripts.raw&#x2f;bitty&#x2f;bitty-9.0.0-beta1.source.js" type="module"></script>
+    
+
+
+
+
+
+
+
+
+
+
+
+<link rel="shortcut icon" href="/favicon.ico" />
+<title>Advance a Slide Deck with a Keypress</title>
+<meta property="og:title" content="Advance a Slide Deck with a Keypress" />
+<meta name="description" content="the online home of alan w smith" />
+<meta property="og:description" content="the online home of alan w smith" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https:&#x2f;&#x2f;al9000.com&#x2f;javascript&#x2f;1/
+" />
+<meta property="og:image" content="https:&#x2f;&#x2f;al9000.com/og-image.jpg" />
+<link rel="apple-touch-icon" sizes="180x180" href="&#x2f;favicons/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="&#x2f;favicons/favicon-16x16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="&#x2f;favicons/favicon-32x32.png" />
+<link rel="manifest" href="&#x2f;favicons/site.webmanifest" />
+<link rel="mask-icon" href="&#x2f;favicons/safari-pinned-tab.svg" color="#5bbad5" />
+<link rel="alternate" type="application/atom+xml" title="al9000.com" href="/rss/feed.xml" />
+<link
+  rel="site.standard.publication"
+  href="at://did:plc:hehia4csii5iipebsgolxxal/site.standard.publication&#x2f;3mp5l453r552a"
+/>
+
+
+
+
+    
+    
+    
+    
+
+    
+
+
+    <style>
+    </style>
+    
+  </head>
+  <body class="page">
+<noscript>
+  <p>
+    NOTE: Some pages on this site rely on JavaScript. 
+    It's not currently available in your
+    browser/reader. Depending on the page,
+    some or all of the content may not
+    work correctly without it. 
+  </p>
+
+</noscript>
+
+    <div class="payload">
+      <header class="default-wrapper xlarge-bottom-margin xlarge-bottom-padding small-font-size">
+<noscript>
+  <p>
+    NOTE: This site use JavaScript which appears to be turned off. 
+    Some content will be fine, but some things won't work.
+  </p>
+
+</noscript>
+  <div class="top-nav">
+    <a href="/">home</a>
+    <a href="/tools">tools</a>
+    <a href="/rss/">rss</a> ~
+    <a href="https://bittyjs.com/">bitty</a> ~
+    <a href="https://neodoc.style/">neodoc</a>
+  </div>
+
+
+</header>
+
+
+<main class="default default-wrapper default-flow">
+
+  <hgroup class="default">
+      <div class="title-wrapper">
+        <h1>Advance a Slide Deck with a Keypress</h1>
+      </div>
+  </hgroup>
+
+
+<p>I make the slide decks for my
+talks and presentations in HTML.
+This is what I use to add next/prvious
+functionality from the arrow keys.</p>
+<h3>Hash Based Navigation</h3>
+
+
+<div class="highlight-wrapper"><div class="code-block numbers copy-button"><pre><span class="line-marker" data-line="1"></span><span class="source js"><span class="storage type js">let</span> <span class="variable other readwrite js">counter</span> <span class="keyword operator assignment js">=</span> <span class="constant numeric js">1</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="2"></span><span class="storage type js">let</span> <span class="variable other readwrite js">min</span> <span class="keyword operator assignment js">=</span> <span class="constant numeric js">1</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="3"></span><span class="storage type js">let</span> <span class="variable other readwrite js">max</span> <span class="keyword operator assignment js">=</span> <span class="constant numeric js">10</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="4"></span>
+<span class="line-marker" data-line="5"></span><span class="meta function declaration js"><span class="storage type function js">function</span> <span class="entity name function js">addHashNav</span><span class="punctuation section group begin js">(</span><span class="punctuation section group end js">)</span><span class="meta function declaration js"> </span></span><span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="6"></span>    <span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="support type object dom js">window</span><span class="punctuation accessor js">.</span><span class="meta property object js">location</span><span class="punctuation accessor js">.</span><span class="meta property object js">hash</span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="7"></span>	<span class="storage type js">const</span> <span class="variable other readwrite js">checkValue</span> <span class="keyword operator assignment js">=</span> <span class="meta function-call js"><span class="support function js">parseInt</span><span class="meta group js"><span class="punctuation section group js">(</span><span class="support type object dom js">window</span><span class="punctuation accessor js">.</span><span class="meta property object js">location</span><span class="punctuation accessor js">.</span><span class="meta property object js">hash</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">slice</span><span class="meta group js"><span class="punctuation section group js">(</span><span class="constant numeric js">1</span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="8"></span>	<span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="support class builtin js">Number</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">isInteger</span><span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other readwrite js">checkValue</span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="9"></span>	    <span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other readwrite js">checkValue</span> <span class="keyword operator relational js">&gt;=</span> <span class="variable other readwrite js">min</span> <span class="keyword operator logical js">&amp;&amp;</span> <span class="variable other readwrite js">checkValue</span> <span class="keyword operator relational js">&lt;=</span> <span class="variable other readwrite js">max</span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="10"></span>		<span class="variable other readwrite js">counter</span> <span class="keyword operator assignment js">=</span> <span class="variable other readwrite js">checkValue</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="11"></span>	    </span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="12"></span>	</span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="13"></span>    </span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="14"></span>    
+<span class="line-marker" data-line="15"></span>    <span class="support type object dom js">document</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">addEventListener</span><span class="meta group js"><span class="punctuation section group js">(</span><span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>keydown<span class="punctuation definition string end js">&quot;</span></span><span class="punctuation separator comma js">,</span> <span class="meta function declaration js"><span class="punctuation section group begin js">(</span><span class="variable parameter function js">event</span><span class="punctuation section group end js">)</span><span class="meta function declaration js"> </span><span class="storage type function arrow js">=&gt;</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="16"></span>	<span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowRight<span class="punctuation definition string end js">&quot;</span></span>
+<span class="line-marker" data-line="17"></span>	    <span class="keyword operator logical js">||</span> <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowUp<span class="punctuation definition string end js">&quot;</span></span>
+<span class="line-marker" data-line="18"></span>	    <span class="keyword operator logical js">||</span> <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowLeft<span class="punctuation definition string end js">&quot;</span></span>
+<span class="line-marker" data-line="19"></span>	    <span class="keyword operator logical js">||</span> <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowDown<span class="punctuation definition string end js">&quot;</span></span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="20"></span>	    <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">preventDefault</span><span class="meta group js"><span class="punctuation section group js">(</span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="21"></span>	</span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="22"></span>
+<span class="line-marker" data-line="23"></span>    <span class="punctuation section block js">}</span></span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span>
+<span class="line-marker" data-line="24"></span>    <span class="support type object dom js">document</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">addEventListener</span><span class="meta group js"><span class="punctuation section group js">(</span><span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>keyup<span class="punctuation definition string end js">&quot;</span></span><span class="punctuation separator comma js">,</span> <span class="meta function declaration js"><span class="punctuation section group begin js">(</span><span class="variable parameter function js">event</span><span class="punctuation section group end js">)</span><span class="meta function declaration js"> </span><span class="storage type function arrow js">=&gt;</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="25"></span>	<span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowRight<span class="punctuation definition string end js">&quot;</span></span> <span class="keyword operator logical js">||</span> <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowUp<span class="punctuation definition string end js">&quot;</span></span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="26"></span>	    <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta function-call method js"><span class="variable function js">preventDefault</span><span class="meta group js"><span class="punctuation section group js">(</span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="27"></span>	    <span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other readwrite js">counter</span> <span class="keyword operator relational js">&lt;</span> <span class="variable other readwrite js">max</span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="28"></span>		<span class="variable other readwrite js">counter</span> <span class="keyword operator assignment augmented js">+=</span> <span class="constant numeric js">1</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="29"></span>		<span class="support type object dom js">window</span><span class="punctuation accessor js">.</span><span class="meta property object js">location</span><span class="punctuation accessor js">.</span><span class="meta property object js">hash</span> <span class="keyword operator assignment js">=</span> <span class="variable other readwrite js">counter</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="30"></span>	    </span><span class="meta block js"><span class="punctuation section block js">}</span></span></span> 
+<span class="line-marker" data-line="31"></span>	</span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="32"></span>	<span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowLeft<span class="punctuation definition string end js">&quot;</span></span> <span class="keyword operator logical js">||</span> <span class="variable other object js">event</span><span class="punctuation accessor js">.</span><span class="meta property object js">code</span> <span class="keyword operator comparison js">===</span> <span class="string quoted double js"><span class="punctuation definition string begin js">&quot;</span>ArrowDown<span class="punctuation definition string end js">&quot;</span></span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="33"></span>	    <span class="meta conditional js"><span class="keyword control conditional js">if</span> <span class="meta group js"><span class="punctuation section group js">(</span><span class="variable other readwrite js">counter</span> <span class="keyword operator relational js">&gt;</span> <span class="variable other readwrite js">min</span><span class="punctuation section group js">)</span></span> <span class="meta block js"><span class="punctuation section block js">{</span>
+<span class="line-marker" data-line="34"></span>		<span class="variable other readwrite js">counter</span> <span class="keyword operator assignment augmented js">-=</span> <span class="constant numeric js">1</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="35"></span>		<span class="support type object dom js">window</span><span class="punctuation accessor js">.</span><span class="meta property object js">location</span><span class="punctuation accessor js">.</span><span class="meta property object js">hash</span> <span class="keyword operator assignment js">=</span> <span class="variable other readwrite js">counter</span><span class="punctuation terminator statement js">;</span>
+<span class="line-marker" data-line="36"></span>	    </span><span class="meta block js"><span class="punctuation section block js">}</span></span></span> 
+<span class="line-marker" data-line="37"></span>	</span><span class="meta block js"><span class="punctuation section block js">}</span></span></span>
+<span class="line-marker" data-line="38"></span>    <span class="punctuation section block js">}</span></span></span><span class="meta group js"><span class="punctuation section group js">)</span></span></span>
+<span class="line-marker" data-line="39"></span><span class="punctuation section block js">}</span></span></span></pre></div></div>
+<script type="module">
+let counter = 1;
+let min = 1;
+let max = 10;
+
+function addHashNav() {
+    if (window.location.hash) {
+	const checkValue = parseInt(window.location.hash.slice(1));
+	if (Number.isInteger(checkValue)) {
+	    if (checkValue >= min && checkValue <= max) {
+		counter = checkValue;
+	    }
+	}
+    }
+    
+    document.addEventListener("keydown", (event) => {
+	if (event.code === "ArrowRight"
+	    || event.code === "ArrowUp"
+	    || event.code === "ArrowLeft"
+	    || event.code === "ArrowDown") {
+	    event.preventDefault();
+	}
+
+    })
+    document.addEventListener("keyup", (event) => {
+	if (event.code === "ArrowRight" || event.code === "ArrowUp") {
+	    event.preventDefault();
+	    if (counter < max) {
+		counter += 1;
+		window.location.hash = counter;
+	    } 
+	}
+	if (event.code === "ArrowLeft" || event.code === "ArrowDown") {
+	    if (counter > min) {
+		counter -= 1;
+		window.location.hash = counter;
+	    } 
+	}
+    })
+}
+
+
+
+addHashNav();
+
+</script>
+
+<p>(this is what's live on this page)</p>
+<h3>Query String Based Navigation</h3>
+<h3>URL Based Navigation</h3>
+
+<div class="end-of-line"></div>
+
+
+
+</main>
+
+<footer class="default">
+  <div>
+    from <a href="https://bsky.app/profile/al9000.com">alan w smith</a>
+  </div>
+  <div>
+    who also makes <a href="https://bittyjs.com">bitty</a>
+  </div>
+  <div>
+    and designed <a href="https://neodoc.style">neodoc</a>
+  </div>
+
+      
+  <div>
+    <button
+      class="default-wrapper text-align-center faded-base-color"
+      data-s="copyElement"
+      style="opacity: 0.20; padding-bottom: 0.3rem;"
+    >
+      <span>
+      id = "01/nh/88/nr"
+      </span>
+    </button>
+  </div>
+      
+</footer>
+
+
+    </div>
+
+
+    <div class="templates" hidden>
+      <bitty-9 data-connect="/bits/default.js"></bitty-9>
+      <script type="module" src="/bits/components.js"></script>
+
+
+
+    </div>
+  </body>
+</html>

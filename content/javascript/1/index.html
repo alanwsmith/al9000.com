@@ -1,0 +1,52 @@
+== extends "/templates.inc/switches/javascript.html"
+
+== block toml
+title = "Advance a Slide Deck with a Keypress"
+created = 2026-12-05T10:42:00-04:00
+status = "draft"
+flags = ["no-date"]
+== endblock
+
+
+== block head
+== endblock
+
+
+== block content 
+== filter md
+
+I make the slide decks for my
+talks and presentations in HTML. 
+This is what I use to add next/prvious
+functionality from the arrow keys.
+
+### Hash Based Navigation 
+== endfilter
+
+
+== filter highlight("js")
+== include dir() + "/scripts.raw/hash-nav.js"
+== endfilter
+
+<script type="module">
+[@ rawFile(dir() + "/scripts.raw/hash-nav.js") @]
+[@ rawFile(dir() + "/scripts.raw/start-hash-nav.js") @]
+</script>
+
+== filter md
+(this is what's live on this page)
+
+### Query String Based Navigation 
+
+
+
+
+
+### URL Based Navigation 
+
+
+
+
+
+== endfilter
+== endblock
