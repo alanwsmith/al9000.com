@@ -405,7 +405,7 @@ Things to run with the after-init-hook
   (add-hook 'after-init-hook
   	  (lambda ()
   	    (projectile-mode +1)
-  	    (projectile-switch-project-by-name "~/workshop/grimoire")
+  	    (projectile-switch-project-by-name "~/workshop/neodoc/neodoc")
   	  (tab-bar-close-other-tabs)))
 #+end_src
 
