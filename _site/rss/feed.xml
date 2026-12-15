@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-14T20:50:08-05:00</updated>
+  <updated>2026-12-14T20:52:13-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -19,6 +19,8 @@ Invictus, over and over again.
 Like, repeatedly for the next
 20 years. What would that look like.
 This page will answer that question.</p>
+<h2>Dec. 14, 2026</h2>
+<p><youtube-player :video="kOCPqCVrL_k"></youtube-player></p>
 <h2>The Poem</h2>
 <p>Out of the night that covers me<br />
 Black as the pit from pole to pole,<br />
@@ -36,8 +38,6 @@ Finds, and shall find, me unafraid.</p>
 How charged with punishments the scroll,<br />
 I am the master of my fate:<br />
 I am the captain of my soul.</p>
-<h2>Dec. 14, 2026</h2>
-<p><youtube-player :video="kOCPqCVrL_k"></youtube-player></p>
 <h2>Links</h2>
 <p><a href="https://en.wikipedia.org/wiki/Invictus">Wikipedia</a></p>
 
