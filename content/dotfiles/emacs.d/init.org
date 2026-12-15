@@ -405,7 +405,7 @@ Things to run with the after-init-hook
   (add-hook 'after-init-hook
   	  (lambda ()
   	    (projectile-mode +1)
-  	    (projectile-switch-project-by-name "~/workshop/grimoire")
+  	    (projectile-switch-project-by-name "~/workshop/neodoc/neodoc")
   	  (tab-bar-close-other-tabs)))
 #+end_src
 
@@ -430,6 +430,29 @@ Things to run with the after-init-hook
   			     (interactive)
   			     (insert "  ")))))
 #+end_src
+
+** Auto-Format JSON on Save
+*** Setup
+
+#+begin_src emacs-lisp
+  (require 'json)
+  (defun my-json-format-on-save ()
+    "Pretty-print the whole JSON buffer before saving."
+    (save-excursion
+      (save-restriction
+        (widen)
+        (json-pretty-print-buffer))))
+  (defun my-enable-json-format-on-save ()
+    "Enable JSON formatting for this buffer."
+    (add-hook 'before-save-hook #'my-json-format-on-save nil t))
+  (add-hook 'js-json-mode-hook #'my-enable-json-format-on-save)
+  (message "Loading json auto save")
+#+end_src
+
+*** Archive
+
+  ;(add-hook 'json-mode-hook #'my-enable-json-format-on-save)
+  ;(add-hook 'json-ts-mode-hook #'my-enable-json-format-on-save)
 
 ** Auto Scrolling
 
@@ -563,12 +586,21 @@ is contained in the .el files I update myself.
   (setq custom-file (locate-user-emacs-file "custom-sink.el"))
 #+end_src
 
+** Set JSON Spacing to two spaces
+*** Setup
+
+#+begin_src emacs-lisp
+  (add-hook 'js-json-mode-hook
+          (lambda ()
+            (setq-local js-indent-level 2
+                        indent-tabs-mode nil)))
+#+end_src
+
+
 ** Show column number in modeline
 
 #+begin_src emacs-lisp
-
   (column-number-mode)
-
 #+end_src
 
 ** Theme

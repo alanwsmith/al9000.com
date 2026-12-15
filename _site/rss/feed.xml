@@ -2,12 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-06T14:48:36-05:00</updated>
+  <updated>2026-12-14T20:50:08-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
   <id>urn:uuid:39128ebc-da76-4085-a176-9e52ca29bddc</id>
 
+  
+  <entry>
+    <title>Reading Invictus</title><link href="https://al9000.com&#x2f;invictus/"/><id>urn:uuid:6abef174-0373-574c-80cb-f2664af72772</id>
+    <updated>2026-12-14T19:10:00-05:00</updated>
+    <summary><![CDATA[
+<h2>Readings</h2>
+<p>So, here's an idea. What if I read
+Invictus, over and over again.
+Like, repeatedly for the next
+20 years. What would that look like.
+This page will answer that question.</p>
+<h2>The Poem</h2>
+<p>Out of the night that covers me<br />
+Black as the pit from pole to pole,<br />
+I thank whatever gods may be<br />
+For my unconquerable soul.</p>
+<p>In the fell clutch of circumstance,<br />
+I have not winced nor cried aloud.<br />
+Under the bludgeonings of chance<br />
+My head is bloody, but unbowed.</p>
+<p>Beyond this place of wrath and tears<br />
+Looms but the Horror of the shade,<br />
+And yet the menace of the years<br />
+Finds, and shall find, me unafraid.</p>
+<p>It matters not how strait the gate,<br />
+How charged with punishments the scroll,<br />
+I am the master of my fate:<br />
+I am the captain of my soul.</p>
+<h2>Dec. 14, 2026</h2>
+<p><youtube-player :video="kOCPqCVrL_k"></youtube-player></p>
+<h2>Links</h2>
+<p><a href="https://en.wikipedia.org/wiki/Invictus">Wikipedia</a></p>
+
+
+]]></summary>
+  </entry>
   
   <entry>
     <title>Sans AI - An Attempting to Prevent AI Scraping with a Font</title><link href="https://al9000.com&#x2f;blog&#x2f;4029/"/><id>urn:uuid:c08242a1-61db-5025-bb6d-211b3ea6452f</id>
