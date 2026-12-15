@@ -2,12 +2,189 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-14T20:52:13-05:00</updated>
+  <updated>2026-12-15T01:20:48-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
   <id>urn:uuid:39128ebc-da76-4085-a176-9e52ca29bddc</id>
 
+  
+  <entry>
+    <title>Music Porn</title><link href="https://al9000.com&#x2f;blog&#x2f;4031/"/><id>urn:uuid:6e9d6991-c713-52d2-ae01-66d2df4a9239</id>
+    <updated>2026-12-14T23:59:00-05:00</updated>
+    <summary><![CDATA[
+<p>Technically, not porn. But, jesus christ.</p>
+<p><youtube-player :video="Kq4OtRsdXls"></youtube-player></p>
+<p><youtube-player :video="qetW6R9Jxs4"></youtube-player></p>
+<p><youtube-player :video="FmaE4hHLFbA"></youtube-player></p>
+
+
+]]></summary>
+  </entry>
+  
+  <entry>
+    <title>2026 Week Notes #49</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;49/"/><id>urn:uuid:078a3c61-0327-5f01-ad7f-302fb6279f63</id>
+    <updated>2026-11-30T10:10:00-05:00</updated>
+    <summary><![CDATA[
+
+<h2>Monday - November 30th</h2>
+<ul>
+<li>Working on refinements to the
+lightning talk I gave on <a href="https://neodoc.style/">Neodoc</a>
+at the NY Atmosphere Community
+day earlier this year. I'll
+record and post it to add it
+to my submission to speak
+at the <a href="https://atmosphereconf.org/">2027 Atmosphere Conference</a>.</li>
+</ul>
+<h2>Tuesday - December 1st</h2>
+<ul>
+<li>
+<p>Spent most of the day working on
+refining the lightning talk.
+I could not have made a better
+choice than writing my own little
+web site to generate the slides
+as HTML instead of using Keynote
+or Powerpoint or whatever.</p>
+<p>Part of that is I realized there's
+a really nice way to make slides that
+show several steps, one after the other.
+I start by making all the steps as
+includes and generate one file for each
+of the step. Each file actually
+has all the steps in it. But, I
+use CSS to hide them until they are
+ready to show.</p>
+<p>Right now, each slide is its
+own HTML file. It would be possible
+to use something like <a href="https://bittyjs.com/">bitty</a>
+to reduces multi-step processed to a
+single page that's updated via
+JavaScript. But, that would mean
+adding a second type of navigation
+into the mix and additional work
+to combine the two. That's
+not currently worth the effort.</p>
+</li>
+<li>
+<p>[later that night] - finished up the first
+full pass of the rework of
+the lightning talk. I'm really pleased
+with where it's at. All the content
+is set. Just needs a final polish
+tomorrow before recording it.
+I'm excited about posting it so
+I can send it to the folks doing
+the selection for Atmosphere Conf to
+hopefully help me get selected
+to do a talk there.</p>
+</li>
+</ul>
+<h2>Wednesday - December 2nd</h2>
+<ul>
+<li>
+<p>Saw my therapist today. I've been
+feeling good and getting a lot of
+work done and am taking my shot
+with the AT Proto talk proposal.
+Given the energy, I was wondering
+if I miiiiiight be a little manic.
+She said she didn't see anything
+at all in the session that concerned
+her.</p>
+<p>Very cool. Would love for this
+energy and connection and presense
+to become the standard.</p>
+</li>
+<li>
+<p>Also, decided in therapy to day
+that I'm going to the Atmosphere
+conf regardless of if I'm speaking
+or not. When I first thought about it,
+I figured I'd only go if I
+got selected. But, I want to
+go regardless. Even if I'm not speaking
+it'll be great to see the conference
+and I'm sure I'll end up with the
+chance to talk to some folks about
+Neodoc even if I'm not on stage.</p>
+<p>Also, it's a trip to the Netherlands.</p>
+<p>Took me a min to get bit to get
+my head around it, but that's something
+therapy is great for. I probably
+would have gotten around to the idea
+of going regardless on my own, but
+I sure as hell got there faster
+thanks to the session.</p>
+</li>
+</ul>
+<h2>Saturday - Dec. 5th</h2>
+<ul>
+<li>Been working on the lightning
+talk/presentation for Neodoc.
+I've got it finalized and have
+been practing it (and making
+minor tweaks when I hit frictions).
+I'm really happy with it and
+the refimenents I've put in place.</li>
+</ul>
+<p>It'll both promote Neodoc, but
+also promote the atmosphere.</p>
+<ul>
+<li>It's midnight now. I took
+a break from practinng the talk
+and watched the first episode
+of Blade Runner 2099. The first
+couple minutes started out pretty
+strong but it fell flat after
+that.</li>
+</ul>
+<p>Not sure if I'll watch more
+or not.</p>
+<ul>
+<li>I did start a <code>/shows</code> directory
+for the site. In stead of doing
+what I did with movies and
+using the names for the sub folders
+I just using an incrementing
+number the same way I am
+with blogs.</li>
+</ul>
+<p>In fact, I'm planning to go back
+and rework the movies direcotry
+to do the same thing. The way
+it's leaning, I'll store stuff
+in top level directories by
+content type and then everything
+below that will just be numbered
+folders.</p>
+<p>I'll use search to find stuff.</p>
+<ul>
+<li>When I wrote the blade runner
+show page I did it in straight
+neodoc. I'd been using HTML
+with markdown processing for
+this site up until now.</li>
+</ul>
+<p>That's how I got moving on it.
+But, I'm going to be finishing up
+the work to make Neodoc a
+standalone library. Writing
+in that format mean nothing
+I write will post for now.
+I'm good with that since it's
+preasure that'll help me
+get the tool finished.</p>
+<p>I'll be using the format
+here going forward (and migrating
+stuf that's not in it to neodoc
+once the libray is in play)</p>
+<p>It'll be nice to just be
+writing in the format again.</p>
+
+]]></summary>
+  </entry>
   
   <entry>
     <title>Reading Invictus</title><link href="https://al9000.com&#x2f;invictus/"/><id>urn:uuid:6abef174-0373-574c-80cb-f2664af72772</id>
@@ -3513,7 +3690,8 @@ me sooo much time. It almost feels like cheating.</p>
     and designed <a href="https://neodoc.style">neodoc</a>
   </div>
 
-      
+  
+
 </footer>
 
 
@@ -3871,7 +4049,8 @@ The extra styles look like this:</p>
     and designed <a href="https://neodoc.style">neodoc</a>
   </div>
 
-      
+  
+
 </footer>
 
 
@@ -4975,7 +5154,8 @@ want to check it out.
     and designed <a href="https://neodoc.style">neodoc</a>
   </div>
 
-      
+  
+
 </footer>
 
 
