@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-15T01:20:48-05:00</updated>
+  <updated>2026-12-15T19:05:48-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -190,33 +190,52 @@ writing in the format again.</p>
     <title>Reading Invictus</title><link href="https://al9000.com&#x2f;invictus/"/><id>urn:uuid:6abef174-0373-574c-80cb-f2664af72772</id>
     <updated>2026-12-14T19:10:00-05:00</updated>
     <summary><![CDATA[
-<h2>Readings</h2>
-<p>So, here's an idea. What if I read
-Invictus, over and over again.
-Like, repeatedly for the next
-20 years. What would that look like.
-This page will answer that question.</p>
-<h2>Dec. 14, 2026</h2>
-<p><youtube-player :video="kOCPqCVrL_k"></youtube-player></p>
+<h2>The Idea</h2>
+<p>What if I read Invictus, over
+and over again? Like, repeatedly for
+the next 20 years. What would that
+look like?</p>
+<p>This page will answer that question.</p>
 <h2>The Poem</h2>
-<p>Out of the night that covers me<br />
+
+<blockquote>
+  <p>
+Out of the night that covers me<br />
 Black as the pit from pole to pole,<br />
 I thank whatever gods may be<br />
-For my unconquerable soul.</p>
-<p>In the fell clutch of circumstance,<br />
+For my unconquerable soul.
+</p>
+
+  <p>
+In the fell clutch of circumstance,<br />
 I have not winced nor cried aloud.<br />
 Under the bludgeonings of chance<br />
-My head is bloody, but unbowed.</p>
-<p>Beyond this place of wrath and tears<br />
+My head is bloody, but unbowed.
+</p>
+
+<p>
+Beyond this place of wrath and tears<br />
 Looms but the Horror of the shade,<br />
 And yet the menace of the years<br />
-Finds, and shall find, me unafraid.</p>
-<p>It matters not how strait the gate,<br />
+Finds, and shall find, me unafraid.
+</p>
+
+<p>
+It matters not how strait the gate,<br />
 How charged with punishments the scroll,<br />
 I am the master of my fate:<br />
-I am the captain of my soul.</p>
+I am the captain of my soul. 
+</p>
+</blockquote>
+
+<h2>The Readings</h2>
+<h3>Dec. 15, 2026</h3>
+<p><youtube-player :video="xjtFIsZ3z0o"></youtube-player></p>
+<h3>Dec. 14, 2026</h3>
+<p><youtube-player :video="kOCPqCVrL_k"></youtube-player></p>
 <h2>Links</h2>
-<p><a href="https://en.wikipedia.org/wiki/Invictus">Wikipedia</a></p>
+<p><a href="https://en.wikipedia.org/wiki/Invictus">Invictus</a></p>
+<p><a href="https://en.wikipedia.org/wiki/William_Ernest_Henley">William Ernest Henley</a></p>
 
 
 ]]></summary>
@@ -3185,10 +3204,6 @@ let it get too sideways.</p>
 <link rel="manifest" href="&#x2f;favicons/site.webmanifest" />
 <link rel="mask-icon" href="&#x2f;favicons/safari-pinned-tab.svg" color="#5bbad5" />
 <link rel="alternate" type="application/atom+xml" title="al9000.com" href="/rss/feed.xml" />
-<link
-  rel="site.standard.publication"
-  href="at://did:plc:hehia4csii5iipebsgolxxal/site.standard.publication&#x2f;3mp5l453r552a"
-/>
 
 
 
@@ -3697,9 +3712,10 @@ me sooo much time. It almost feels like cheating.</p>
 
     </div>
 
-
     <div class="templates" hidden>
+      <button data-s="toggleSpellCheck">Toggle Spell Check</button>
       <bitty-9 data-connect="/bits/default.js"></bitty-9>
+      <bitty-9 data-connect="/bits/local-spell-check.raw.js"></bitty-9>
       <script type="module" src="/bits/components.js"></script>
 
 
@@ -4972,10 +4988,6 @@ the timestamps I use look like this:</li>
 <link rel="manifest" href="&#x2f;favicons/site.webmanifest" />
 <link rel="mask-icon" href="&#x2f;favicons/safari-pinned-tab.svg" color="#5bbad5" />
 <link rel="alternate" type="application/atom+xml" title="al9000.com" href="/rss/feed.xml" />
-<link
-  rel="site.standard.publication"
-  href="at://did:plc:hehia4csii5iipebsgolxxal/site.standard.publication&#x2f;3mp5l453r552a"
-/>
 
 
 
@@ -5161,9 +5173,10 @@ want to check it out.
 
     </div>
 
-
     <div class="templates" hidden>
+      <button data-s="toggleSpellCheck">Toggle Spell Check</button>
       <bitty-9 data-connect="/bits/default.js"></bitty-9>
+      <bitty-9 data-connect="/bits/local-spell-check.raw.js"></bitty-9>
       <script type="module" src="/bits/components.js"></script>
 
 
@@ -9368,10 +9381,6 @@ with a bunch of random characters.</p>
 <link rel="manifest" href="&#x2f;favicons/site.webmanifest" />
 <link rel="mask-icon" href="&#x2f;favicons/safari-pinned-tab.svg" color="#5bbad5" />
 <link rel="alternate" type="application/atom+xml" title="al9000.com" href="/rss/feed.xml" />
-<link
-  rel="site.standard.publication"
-  href="at://did:plc:hehia4csii5iipebsgolxxal/site.standard.publication&#x2f;3mp5l453r552a"
-/>
 
 
 
@@ -9404,9 +9413,10 @@ with a bunch of random characters.</p>
       
     </div>
 
-
     <div class="templates" hidden>
+      <button data-s="toggleSpellCheck">Toggle Spell Check</button>
       <bitty-9 data-connect="/bits/default.js"></bitty-9>
+      <bitty-9 data-connect="/bits/local-spell-check.raw.js"></bitty-9>
       <script type="module" src="/bits/components.js"></script>
 
 
