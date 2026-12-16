@@ -594,9 +594,11 @@ svg {
   height: auto;
 }
 
+/*
 .templates {
   display: none;
 }
+*/
 
 .text-block {
   background-color: var(--default-match-color);
