@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-18T08:18:08-05:00</updated>
+  <updated>2026-12-19T10:40:12-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -439,6 +439,8 @@ I am the captain of my soul.
 </blockquote>
 
 <h2>The Readings</h2>
+<h3>Dec. 18, 2026</h3>
+<p><youtube-player :video="7gVbfXZyg1A"></youtube-player></p>
 <h3>Dec. 17, 2026</h3>
 <p><youtube-player :video="yT_6jedeZyI"></youtube-player></p>
 <h3>Dec. 16, 2026</h3>
