@@ -31,7 +31,7 @@ grimoire set up.
 
 * Notes
 
-** Updating 
+** Updating
 
 The contents of the source blocks in this file are
 automatcially tangled to the `~/.emacs.d/init.el`
@@ -93,15 +93,17 @@ The second half of the mapping is done via:
 *** Setup
 
 #+begin_src emacs-lisp
-  (defun aws/check-for-projectile-tab-names ()
-    "Check for a .tab-name file to set the tab-bar-mode tab with"
-    (let ((path (aws/file-exists-in-project ".tab-name")))
-      (when path
-        (tab-bar-rename-tab 
-         (with-temp-buffer
-  	 (insert-file path)
-  	 (string-trim (buffer-string)))))))
-  (add-hook 'projectile-after-switch-project-hook #'aws/check-for-projectile-tab-names)
+  ;; NOTE: REMOVED FOR NOW WHILE TURNING OFF TAB BAR MODE
+
+  ;; (defun aws/check-for-projectile-tab-names ()
+  ;;   "Check for a .tab-name file to set the tab-bar-mode tab with"
+  ;;   (let ((path (aws/file-exists-in-project ".tab-name")))
+  ;;     (when path
+  ;;       (tab-bar-rename-tab 
+  ;;        (with-temp-buffer
+  ;; 	 (insert-file path)
+  ;; 	 (string-trim (buffer-string)))))))
+  ;; (add-hook 'projectile-after-switch-project-hook #'aws/check-for-projectile-tab-names)
 #+end_src
 
 
@@ -406,9 +408,10 @@ Things to run with the after-init-hook
   	  (lambda ()
   	    (projectile-mode +1)
   	    (projectile-switch-project-by-name "~/workshop/neodoc/neodoc")
-  	  (tab-bar-close-other-tabs)))
+  	    ;; temporary off while turning of tab bar mode
+  	 ;; (tab-bar-close-other-tabs)
+  	  ))
 #+end_src
-
 
 
 * Basics
@@ -515,11 +518,17 @@ This does stuff like allow vertico to preserve
 position history. 
 
 #+begin_src emacs-lisp
-
   (use-package savehist
     :init
     (savehist-mode))
 
+#+end_src
+
+** Prevent backup files
+*** Setup
+
+#+begin_src emacs-lisp
+  (setq make-backup-files nil)
 #+end_src
 
 ** Prevent overtaking windows
@@ -684,6 +693,24 @@ this is how you turn off the start up message
 #+begin_src emacs-lisp
   (add-to-list 'auto-mode-alist '("\\.rs\\'" . rust-ts-mode))
   (add-to-list 'major-mode-remap-alist '(rust-mode . rust-ts-mode))
+#+end_src
+
+
+** Turn on rust formatter. 
+
+Note that in order for this to work, had to do
+`M-x package-install RET rust-mode RET`.
+
+And the "rustfmt.toml" file needs to have
+`edition = "2024"` in it. 
+
+#+begin_src emacs-lisp
+  (require 'rust-rustfmt)
+  (add-hook 'rust-ts-mode-hook
+  	  (lambda ()
+            ;; Format only Rust buffers before saving.
+  	    (add-hook 'before-save-hook #'rust-format-buffer nil t)
+  	    (local-set-key (kbd "C-c C-f") #'rust-format-buffer)))
 #+end_src
 
 
@@ -981,9 +1008,11 @@ Prevent eglot messages from showing up in the minibuffer
   ;; Set up hotkeys for vim
   (evil-define-key '(normal) 'global (kbd ".") 'hydra-file-menu/body)
   (evil-define-key '(normal) 'global (kbd ",") 'hydra-main-menu/body)
-  (evil-define-key '(normal insert) 'global (kbd "C-S-d") 'tab-bar-switch-to-prev-tab)
+  ;; Temporarily off while tab bar mode is off
+  ;(evil-define-key '(normal insert) 'global (kbd "C-S-d") 'tab-bar-switch-to-prev-tab)
   (evil-define-key '(normal insert) 'global (kbd "C-d") 'tab-line-switch-to-prev-tab)
-  (evil-define-key '(normal insert) 'global (kbd "C-S-f") 'tab-bar-switch-to-next-tab)
+  ;; Temporarily off while tab bar mode is off
+  ; (evil-define-key '(normal insert) 'global (kbd "C-S-f") 'tab-bar-switch-to-next-tab)
   (evil-define-key '(normal insert) 'global (kbd "C-f") 'tab-line-switch-to-next-tab)
   (evil-define-key '(normal insert) 'global (kbd "C-s") 'aws/save-all)
   (evil-define-key
@@ -1112,6 +1141,12 @@ Initialize the package
 
 Create the main menu
 
+TODO: Figure out how to get this to work
+where it turns both on and off
+
+[ 9 ] toggle inlay hints
+("9" eglot-inlay-hints-mode :exit t)
+
 #+begin_src emacs-lisp
   (defhydra hydra-main-menu (:hint nil)
     "
@@ -1124,13 +1159,16 @@ Create the main menu
   "
 
     ("c" tab-line-close-tab :exit t)
-    ("C" tab-bar-close-tab :exit t)
+    ;; Temporarily off while tab bar mode is off
+    ; ("C" tab-bar-close-tab :exit t)
     ("t" org-babel-tangle :exit t)
     ("r" aws/run-source-block :exit t)
     ("7" aws/decrease-font-size)
     ("8" aws/increase-font-size)
     ) 
 #+end_src
+
+
 
 Create the file menu
 
@@ -1208,7 +1246,8 @@ Set up projectile to integrate with tab-bar so
 each project gets its own tab. 
 
 #+begin_src emacs-lisp
-  (projectile-session-mode +1)
+  ;; Temporarily off while tab bar mode is off
+  ; (projectile-session-mode +1)
 #+end_src
 
 
@@ -1283,9 +1322,10 @@ Set up tab-bar for treemacs.
 ** Setup
 
 #+begin_src emacs-lisp
-  (use-package treemacs-tab-bar
-    :after (treemacs)
-    :config (treemacs-set-scope-type 'Tabs))
+  ;; Temporarily off while tab bar mode is off
+  ;; (use-package treemacs-tab-bar
+  ;;   :after (treemacs)
+  ;;   :config (treemacs-set-scope-type 'Tabs))
 #+end_src
 
 
@@ -1430,25 +1470,27 @@ by removing `:tangle no`
 *** Setup
 
 #+begin_src emacs-lisp
-  (tab-bar-mode 1)
+  ; (tab-bar-mode 1)
 #+end_src
+
 
 *** Hide new/close buttons for tab-bar tabs
 
 #+begin_src emacs-lisp
-  (setopt tab-bar-close-button-show nil)
-  (setopt tab-bar-new-button nil)
+  ;; (setopt tab-bar-close-button-show nil)
+  ;; (setopt tab-bar-new-button nil)
 #+end_src
 
 *** Set Colors
 
 #+begin_src emacs-lisp
-  (set-face-attribute 'tab-bar nil 
-                      :underline
-  		    '(:color "#444433" :style line :position below))
-  (set-face-attribute 'tab-bar-tab nil :foreground "#998877" :background "#444433")
-  (set-face-attribute 'tab-bar-tab-inactive nil :foreground "#444433")
+  ;; (set-face-attribute 'tab-bar nil 
+  ;;                     :underline
+  ;; 		    '(:color "#444433" :style line :position below))
+  ;; (set-face-attribute 'tab-bar-tab nil :foreground "#998877" :background "#444433")
+  ;; (set-face-attribute 'tab-bar-tab-inactive nil :foreground "#444433")
 #+end_src
+
 
 ** Tab Line Mode
 
