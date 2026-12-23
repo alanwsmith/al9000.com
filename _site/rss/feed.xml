@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-20T22:07:20-05:00</updated>
+  <updated>2026-12-23T03:30:03-06:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -10,8 +10,378 @@
 
   
   <entry>
+    <title>2026 Week Notes #51</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;51/"/><id>urn:uuid:20e7b679-36be-5b32-b082-1dc4bec6d354</id>
+    <updated>2026-12-14T19:18:00-06:00</updated>
+    <summary><![CDATA[
+
+<h2>Monday - Dec. 14th</h2>
+<ul>
+<li>
+<p>I got a
+<a href="https://www.amazon.com/dp/B074F1S194">Cubii JR1, Under Desk Elliptical machine</a>
+a month ago. Finally got it out of the
+box and put it under my desk today.</p>
+<p>First impressions are good. The quick start guide
+says to try it for 5-10 minutes. I ened up
+using it for like an hour (on it's lowest setting)
+without realizing it.</p>
+<p>The only real issue with it is that my
+chair has wheels. The machine comes with
+little stopers to keep chairs from
+moving. It took a few tries to
+line things up. It's also a little
+hard to sit exactly the same distance
+from the desk for extended
+periods.</p>
+<p>The thing I'm considering right now
+is putting wheels on my desk so
+I can adjust the distance I am
+from the keyboard and monitor
+that way.</p>
+</li>
+<li>
+<p>I bought a new camera today.
+Well orderd it.
+It's a <a href="https://www.amazon.com/dp/B0GTZJW13L">Panasonic LUMIX ZS300</a>.</p>
+<p>My ancient, but trusty Canon S110 got
+a hair inside the body that
+produces a line in the middle of
+every image the last time I
+was in bama. I finally
+got up the energy today to
+look into a replacement.</p>
+<p>The Lumix has a 24-360mm
+zoom on it. That's more than
+I really want. The Canon
+was 24-105mm which was perfect.
+I could zoom it all the way in
+and know exactly what I was
+getting without looking.</p>
+<p>I won't be able to do that
+with the Lumix. If I could
+have found a recent camera
+with something more like
+the 24-105, I would have gotten
+it. But, the Lunix came out
+this year so I'm giving it
+a shot.</p>
+</li>
+<li>
+<p>I recorded my first podcast
+in forever yesterday. Actually,
+I recorded two episdoes. Unfortunately,
+I didn't caputure the audio
+during the first one. That's
+what lead to doing the second.</p>
+<p>A bummer, but oh well. I
+expect I'll be doing more
+in the near future.</p>
+</li>
+<li>
+<p>I made a recording of the
+poem Invictus today. My idea
+is that I'll keep recording<br />
+the same poem over and over
+again for as long as I'm kicking
+just as a project to do.</p>
+<p>Key to that is keeping my setup
+set up so that it's easy for
+me to make do the recordings.</p>
+<p>I think doing the frequent readings
+will help with that. So, it's
+a benifical pairing.</p>
+<p>The page I'm posting the videos
+on is here: <a href="/invicus">Reading Invictus</a></p>
+</li>
+<li>
+<p>Oh, yeah. I streamed yesterday and
+today too. I did it on <a href="https://stream.place/">stream.place</a>
+instead of Twitch.</p>
+<p>I had a couple folks stop buy during
+each stream which was very cool. I'd
+done a stream place stream before and
+there was no one. I'm sure that'll
+be the case some times moving forward,
+but having a few folks show up is
+encouraging enought to keep at it.
+(Plus, I'm all about getting
+behind the Atmosphere and apps
+that are built in it).</p>
+</li>
+<li>
+<p>The thing I did on stream was work
+on Neodoc. Yesterday was mainly about
+refining the naming conventions.</p>
+<p>Today was reorganizing the project's
+directory structure to match it.
+Collectively, those updates let me
+get my head back around the project.</p>
+<p>I had the basic parts of the parser
+working and was doing work on the
+renderer so I could see some outputs
+while doing the dev. I've changed
+approaches now. I'm giong to completely
+finish the parser before moving
+on to the renderer. That'll let
+me launch it as a library first.</p>
+<p>Probably no one will use it independenly,
+but getting it fully done before
+moving to the rederer absolutely
+feels like the right move. Mainly
+because the parser will see very
+few changes (ideally none, but I expect
+there will be some bugs that get caught
+as folks begin to use it).</p>
+<p>The render will have much more of
+a beta period where changes take
+place.</p>
+</li>
+<li>
+<p>Oh, yeah. I submitted a talk
+proposal on Neodoc to Atmosphere Conf
+a couple weeks back. Can't remember
+if I mentioned that. I spent
+the week after working on
+a three and a half minute video
+overview of Neodoc and
+got it shipped. That wore
+me out. I was pretty low
+energy for most of last week
+(which is a big reason there
+aren't any week notes for last week).</p>
+</li>
+</ul>
+<h2>Tuesday - Dec. 15th</h2>
+<ul>
+<li>
+<p>I bought the domain <a href="https://atmosphere2027.com">atmoshere2027.com</a>.
+I'm going to do an &quot;In a World&quot;
+movei trailer style intro to the
+atmosphere on it.
+(Ended up buying <a href="https://atmo2027.com/">atmo2027.com</a>
+too since it's shorter to say and type.)</p>
+</li>
+</ul>
+<h2>Wednesday - Dec. 16th</h2>
+<ul>
+<li>
+<p>Got my new drivers license. It
+expires in 2035 which kinda blows
+my mind, but also kinda doesn't.
+I've gotten used to living in
+the 2000s in terms of the
+dates don't mess with me as
+much as the did when things
+first flipped (and all
+the weirdness of the covid
+blast on time).</p>
+</li>
+<li>
+<p>Streamed twice on
+<a href="https://stream.place/">stream.place</a>.
+I've decided I'm going to just
+stream there and not on
+twitch. That, even though I get
+at most like 2 people in chat
+on stream place and it's often
+none. I figure I want the
+atmosphere to grow so I
+should be using it as much
+as possible.</p>
+</li>
+<li>
+<p>I've decided that I'm going
+to build an atmosphere tool
+for building web sites. Really
+what it comes down to is that
+I'll need to rebuild my static
+site generator when I finsih
+extracting Neodoc from the
+current one. So, I might as
+well build it in the atmoephere
+and let other folks use it
+as well.</p>
+</li>
+</ul>
+<p>I've already got the <a href="https://neozine.party/">neozine.party</a>
+domain so that's where it'll go.</p>
+<p>I'm pretty excited about the idea,
+but I don't think I'm manic excited
+about the idea.</p>
+<ul>
+<li>
+<p>I'm really liking the under
+the desk elliptical machine.
+The only issue I'm having with it
+is it keeps slipping forward a little.
+I just put a little bit of any
+slip mat under it to try to
+prevent that, but it's just a bit.
+Might need to get a little more.</p>
+</li>
+<li>
+<p>I'm just generally in a good
+mood and optimitic about the
+future.</p>
+</li>
+<li>
+<p>I've been thinking a lot about
+the strucutre of the web site since
+deciding to move things into
+the atmosphere. I'm pretty sure
+I'm going to end up completely
+removing the need to manage
+file/url names, but just using
+integers for everything. The,
+you can use tags to do managemnet.</p>
+</li>
+</ul>
+<p>Also, thinking there will be a
+<code>path</code> attribute in the metadata
+that you can use to create a
+structure if you want, but that'll
+be for later. And, there's a good
+chance not at all. I think
+just doing search and using tags
+will get pretty far.</p>
+<p>(One thing about the <code>path</code> approach
+is that you can't really move a folder
+and have everything under it change.
+You'd have to update each file. That's
+what leads me to thinking just using
+tabs might work best.</p>
+<p>Tags can include slashes. So, they
+could be nested that way to show a
+structure. You'd still have to
+change in mutliple files if you
+want to move a whole level, but
+I think that's fine.</p>
+<p>So, yeah, probably no <code>path</code>,
+just tags that would allow you
+to assemble a structure if you
+want (which also has the
+benefit that a single file
+can be placed in multiple
+places if you need).</p>
+<h2>Thursday - Dec. 17th</h2>
+<ul>
+<li>
+<p>I made a post in one of the
+discords I'm in about the
+Atmosphere. Someone asked
+what it was. Some folks responeded
+with notes about the tech
+behind it. I wanted to show
+what it provides instead. So,
+I started writing a blog
+post and spent bascailly all
+day on it. It's getting there,
+but still a work in progress.</p>
+</li>
+<li>
+<p>Played some Magic with the
+crew. One one game. Lost
+two (which, when there's four
+people isn't a half bad showing)</p>
+</li>
+</ul>
+<h2>Friday - Dec. 18th</h2>
+<ul>
+<li>
+<p>My first inclunation when I got
+up was to jump back into the
+post I'm working on about The
+Atmosphere. I decided against
+it.</p>
+<p>Generally, when I'm working on
+a post like that, it's pretty much
+all I do until it's done. I
+wanted to intentionally try<br />
+taking a break while I was
+in the middle of it as a kind
+of practice.</p>
+<p>So, I recorded a podcast instead.
+I was going to talk about taking
+a break and the reasons why I was
+doing it, but ended up making
+an episode all about the Atmosphere
+that's geared towards folks who
+aren't techies.</p>
+<p>It ended up being 45min. long and
+does a pretty good job of covering things
+and what the Atmosphere offers. I kicked
+it over to a couple folks at Bluesky
+and they posted it. Always nice to
+get some affirmation like that.</p>
+</li>
+<li>
+<p>Doing the podcast took most of my
+energy for the day. I've been kinda zoned
+out since I posted it. (and took
+a nice long nap since I got up
+earlier than usualy this morning).</p>
+<p>It's 9pm now and I'm re-watching
+an episode of The Newsroom. I'd kinda
+forgotten how sharp the writing is.</p>
+<p>I haven't work on Neodoc today. I
+might still a little later, but I'm
+not going to push it. If the only thing
+I get out today is the podcast, I'm
+good with that.</p>
+</li>
+<li>
+<p>I watched the first 20minutes of
+the Halo TV show. It was a great
+opening. I'll be watching more of
+it based on an internet friends
+high praise of the show.</p>
+</li>
+</ul>
+<h2>Saturday - Dec. 19th</h2>
+<ul>
+<li>
+<p>Setup up the stub web page for
+<a href="https://neozine.party">neozine.parth</a>.
+The idea right now is that I'll
+end up building that out. I'd
+love to see other folks adopt
+Neodoc, and maybe some will,
+but I expect it'll be up to me
+to show what you can really do
+with it.</p>
+</li>
+<li>
+<p>Did a live stream on stream.place.
+No one showed up in chat, but that's
+fine. Someone's gotta be the first
+one doing streaming in the environment.</p>
+</li>
+</ul>
+<p>No idea what the long term prospects
+for it are, but I don't like the
+twitch experience any more because
+of all the ads they throw in front
+of people.</p>
+<ul>
+<li>One thing I did on stream was
+create my first entry in the new
+directory structure format
+for a rust grimoire page on al9000.com.
+I had several entries already like:</li>
+</ul>
+<p>/rust/wasm/encrypt-files-for-static-sites</p>
+<p>The new format is simply:</p>
+<p>/rust/1</p>
+<p>Because fuck having to deal with naming
+for URLs. I'll just search for stuff
+to find it when I need to edit.</p>
+
+]]></summary>
+  </entry>
+  
+  <entry>
     <title>Splop - A Portmanteau for Our Time</title><link href="https://al9000.com&#x2f;blog&#x2f;4030/"/><id>urn:uuid:b4eb8ee3-4c39-5627-8bc1-48b466541d8b</id>
-    <updated>2026-12-14T12:07:00-05:00</updated>
+    <updated>2026-12-14T11:07:00-06:00</updated>
     <summary><![CDATA[
 <h2>Spam Slop</h2>
 <p>I've started receiving a new type of spam.</p>
@@ -221,7 +591,7 @@ and sell it to other businesses.</p>
   
   <entry>
     <title>Music Porn</title><link href="https://al9000.com&#x2f;blog&#x2f;4031/"/><id>urn:uuid:6e9d6991-c713-52d2-ae01-66d2df4a9239</id>
-    <updated>2026-12-14T23:59:00-05:00</updated>
+    <updated>2026-12-14T22:59:00-06:00</updated>
     <summary><![CDATA[
 <p>Technically, not porn. But, jesus christ.</p>
 <p><youtube-player :video="Kq4OtRsdXls"></youtube-player></p>
@@ -234,7 +604,7 @@ and sell it to other businesses.</p>
   
   <entry>
     <title>2026 Week Notes #49</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;49/"/><id>urn:uuid:078a3c61-0327-5f01-ad7f-302fb6279f63</id>
-    <updated>2026-11-30T10:10:00-05:00</updated>
+    <updated>2026-11-30T09:10:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>Monday - November 30th</h2>
@@ -398,7 +768,7 @@ writing in the format again.</p>
   
   <entry>
     <title>Reading Invictus</title><link href="https://al9000.com&#x2f;invictus/"/><id>urn:uuid:6abef174-0373-574c-80cb-f2664af72772</id>
-    <updated>2026-12-14T19:10:00-05:00</updated>
+    <updated>2026-12-14T18:10:00-06:00</updated>
     <summary><![CDATA[
 <h2>The Idea</h2>
 <p>What if I read Invictus, over
@@ -439,6 +809,8 @@ I am the captain of my soul.
 </blockquote>
 
 <h2>The Readings</h2>
+<h3>Dec. 20, 2026</h3>
+<p><youtube-player :video="3AQ9eSlgfb0"></youtube-player></p>
 <h3>Dec. 18, 2026</h3>
 <p><youtube-player :video="7gVbfXZyg1A"></youtube-player></p>
 <h3>Dec. 17, 2026</h3>
@@ -459,7 +831,7 @@ I am the captain of my soul.
   
   <entry>
     <title>Sans AI - An Attempting to Prevent AI Scraping with a Font</title><link href="https://al9000.com&#x2f;blog&#x2f;4029/"/><id>urn:uuid:c08242a1-61db-5025-bb6d-211b3ea6452f</id>
-    <updated>2026-12-06T08:12:00-05:00</updated>
+    <updated>2026-12-06T07:12:00-06:00</updated>
     <summary><![CDATA[
 <blockquote>
 TL;DR
@@ -646,7 +1018,7 @@ but keys can leak as well.</p>
   
   <entry>
     <title>Musical Reality in the World of AI</title><link href="https://al9000.com&#x2f;blog&#x2f;4028/"/><id>urn:uuid:e00bc1ff-75ff-5eaa-828e-13a6ae055262</id>
-    <updated>2026-12-03T00:06:00-05:00</updated>
+    <updated>2026-12-02T23:06:00-06:00</updated>
     <summary><![CDATA[
 <p>This is fucked.</p>
 <p>Some portion of this video is AI<sup>drums</sup>.</p>
@@ -691,7 +1063,7 @@ the comments make it pretty clear.</p>
   
   <entry>
     <title>Video Tabs - Dec. 2, 2026</title><link href="https://al9000.com&#x2f;blog&#x2f;4027/"/><id>urn:uuid:73ceb1a5-b5df-520b-93cb-4cd4c4637304</id>
-    <updated>2026-12-02T05:30:00-05:00</updated>
+    <updated>2026-12-02T04:30:00-06:00</updated>
     <summary><![CDATA[
 <p>I open a ton of tabs with videos I'm interested
 in. Way more than I'll ever get to. I've taken to dropping
@@ -934,7 +1306,7 @@ that one of these days.</p>
   
   <entry>
     <title>2026 Week Notes #48</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;48/"/><id>urn:uuid:971caf96-5ce3-5e3c-82d0-0ebe0e851610</id>
-    <updated>2026-11-27T13:50:00-05:00</updated>
+    <updated>2026-11-27T12:50:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>Thursday - November 26th</h2>
@@ -1055,7 +1427,7 @@ from Neodoc got me over that.</p>
   
   <entry>
     <title>Willow (1988)</title><link href="https://al9000.com&#x2f;movies&#x2f;willow--1988/"/><id>urn:uuid:5bab6118-0944-568f-8234-bb7ceddf92e5</id>
-    <updated>2026-11-28T23:21:00-05:00</updated>
+    <updated>2026-11-28T22:21:00-06:00</updated>
     <summary><![CDATA[
 
 
@@ -1117,7 +1489,7 @@ could fuck you up non-the-less.</p>
   
   <entry>
     <title>Arrival (2016)</title><link href="https://al9000.com&#x2f;movies&#x2f;arrival--2016/"/><id>urn:uuid:957686e7-8bb2-510f-a3ec-5f93eb1a609a</id>
-    <updated>2026-11-28T18:52:00-05:00</updated>
+    <updated>2026-11-28T17:52:00-06:00</updated>
     <summary><![CDATA[
 
 <ul>
@@ -1158,7 +1530,7 @@ number in the future.</p>
   
   <entry>
     <title>Remove the Beginning of an Absolute Path to Make a Relative Path</title><link href="https://al9000.com&#x2f;python&#x2f;3/"/><id>urn:uuid:c00ba170-b585-5fe3-894e-2573448d6e04</id>
-    <updated>2026-11-28T13:10:00-05:00</updated>
+    <updated>2026-11-28T12:10:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>The Code</h2>
@@ -1189,7 +1561,7 @@ not start with a leading <code>/</code>)</p>
   
   <entry>
     <title>Copy the Contents of One Directory into Another Directory</title><link href="https://al9000.com&#x2f;python&#x2f;2/"/><id>urn:uuid:8f16b5d4-a6df-5af3-9abb-c0ae2a623bbf</id>
-    <updated>2026-11-28T09:20:00-05:00</updated>
+    <updated>2026-11-28T08:20:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>The Code</h2>
@@ -1232,7 +1604,7 @@ the destination.</p>
   
   <entry>
     <title>List All Files in a Directory Recursively with Full Paths</title><link href="https://al9000.com&#x2f;python&#x2f;1/"/><id>urn:uuid:2c814314-a936-59e5-83b6-a263f49b6f51</id>
-    <updated>2026-11-28T08:05:00-05:00</updated>
+    <updated>2026-11-28T07:05:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>The Code</h2>
@@ -1290,7 +1662,7 @@ from the method.</p>
   
   <entry>
     <title>Tinker Tailor Soldier Spy (2011)</title><link href="https://al9000.com&#x2f;movies&#x2f;tinker-tailor-soldier-spy--2011/"/><id>urn:uuid:a958f10a-6b88-51bd-9629-3ffa62926aaa</id>
-    <updated>2026-11-27T21:22:00-05:00</updated>
+    <updated>2026-11-27T20:22:00-06:00</updated>
     <summary><![CDATA[
 
 <h2>Rating</h2>
@@ -1348,7 +1720,7 @@ the story.</p>
   
   <entry>
     <title>Blog Directory Structure 9000.1</title><link href="https://al9000.com&#x2f;blog&#x2f;4025/"/><id>urn:uuid:d3519c19-a3b7-5002-aae3-49541cae6119</id>
-    <updated>2026-11-23T15:20:13-05:00</updated>
+    <updated>2026-11-23T14:20:13-06:00</updated>
     <summary><![CDATA[
 <h2>Preface</h2>
 <p>This is how I'm set up at the time of posting.
@@ -1485,7 +1857,7 @@ actually random characters.</p>
   
   <entry>
     <title>A Book Club Trio</title><link href="https://al9000.com&#x2f;blog&#x2f;4024/"/><id>urn:uuid:aee2880a-008b-54ac-90d3-800f0f20d277</id>
-    <updated>2026-11-22T19:41:20-05:00</updated>
+    <updated>2026-11-22T18:41:20-06:00</updated>
     <summary><![CDATA[
 <p>Saw a <a href="https://bsky.app/profile/jacky.wtf/post/3n2trou4spk2i">post on my timeline</a> asking
 what titles I'd put on book club reading list if
@@ -1570,7 +1942,7 @@ central idea is the same.</li>
   
   <entry>
     <title>Dogs, Humans, and Elves</title><link href="https://al9000.com&#x2f;blog&#x2f;4023/"/><id>urn:uuid:8b9390b5-9b33-5d9a-92e3-33267771c94e</id>
-    <updated>2026-11-22T14:57:06-05:00</updated>
+    <updated>2026-11-22T13:57:06-06:00</updated>
     <summary><![CDATA[
 <p>This is the text of a meme from
 r/wholesomememes. Putting it here
@@ -1614,7 +1986,7 @@ as well.</li>
   
   <entry>
     <title>Blogging Tools Are Back Online</title><link href="https://al9000.com&#x2f;blog&#x2f;4022/"/><id>urn:uuid:3335bf70-d293-53d1-ad6b-a9d86a6802e8</id>
-    <updated>2026-11-21T18:46:08-05:00</updated>
+    <updated>2026-11-21T17:46:08-06:00</updated>
     <summary><![CDATA[
 <p>I haven't written in a while.</p>
 <p>Part of that is becaue I haven't had the
@@ -1708,7 +2080,7 @@ I'd had a good night sleep.</p>
   
   <entry>
     <title>Week Notes [2026 #35]</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;35/"/><id>urn:uuid:1f8e201e-a64a-5653-a151-bc9f618a1df3</id>
-    <updated>2026-08-31T10:31:00-04:00</updated>
+    <updated>2026-08-31T09:31:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday [Aug. 31]</h2>
@@ -1843,7 +2215,7 @@ football games.</p>
   
   <entry>
     <title>Week Notes [2026 #34]</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;34/"/><id>urn:uuid:83b95515-2b12-5c31-9784-28ffadb65118</id>
-    <updated>2026-08-25T08:26:00-04:00</updated>
+    <updated>2026-08-25T07:26:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday [Aug. 24, 2026]</h2>
@@ -2097,7 +2469,7 @@ back to emacs is very exciting.</p>
   
   <entry>
     <title>Week Notes [2026 #33]</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;33/"/><id>urn:uuid:145fc011-32bf-5fbc-a674-a58bf0fa47fb</id>
-    <updated>2026-08-17T11:34:00-04:00</updated>
+    <updated>2026-08-17T10:34:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday [Aug. 17th]</h2>
@@ -2155,7 +2527,7 @@ out.</p>
   
   <entry>
     <title>AI&#x2f;LLM Observations [Aug. 2026]</title><link href="https://al9000.com&#x2f;blog&#x2f;4021/"/><id>urn:uuid:cce473c6-3363-5406-b59b-7eeb537ff111</id>
-    <updated>2026-08-19T10:41:34-04:00</updated>
+    <updated>2026-08-19T09:41:34-05:00</updated>
     <summary><![CDATA[
 <h2>In Response</h2>
 <p>A <a href="https://hachyderm.io/deck/@thomasfuchs/117122639321367550">post from Thomas Fuchs</a>
@@ -2570,7 +2942,7 @@ here.</p>
   
   <entry>
     <title>Compare HTML Fragments in Rust to See if They Match</title><link href="https://al9000.com&#x2f;rust&#x2f;misc&#x2f;compare-html/"/><id>urn:uuid:d5fdabfb-14ef-5515-ac18-02fd23c4da65</id>
-    <updated>2026-08-18T18:53:22-04:00</updated>
+    <updated>2026-08-18T17:53:22-05:00</updated>
     <summary><![CDATA[
 <p>I'm working on extracting <a href="https://neodoc.style">NeoDoc</a>
 from my static site generator to
@@ -2698,7 +3070,7 @@ needs to be set up to go through them.</p>
   
   <entry>
     <title>How Creatives and Devs Can All Finally Escape the Control of the Silicon Valley of Evil and Make a Trillion Dollars, Audio Style</title><link href="https://al9000.com&#x2f;blog&#x2f;4020/"/><id>urn:uuid:b031c670-e55f-5809-a3de-5a7051e20005</id>
-    <updated>2026-08-15T16:23:15-04:00</updated>
+    <updated>2026-08-15T15:23:15-05:00</updated>
     <summary><![CDATA[
 <h2>TL;DR</h2>
 <p>
@@ -2870,7 +3242,7 @@ if you're into that type of thing.</p>
   
   <entry>
     <title>Week Notes [2026 #32]</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;32/"/><id>urn:uuid:8c42182d-6347-5e1c-a07e-61c8db691a7a</id>
-    <updated>2026-08-10T01:00:00-04:00</updated>
+    <updated>2026-08-10T00:00:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday - Aug. 10, 2026</h2>
@@ -3067,7 +3439,7 @@ done. Just gotta do the last
   
   <entry>
     <title>AT Proto Lexicon Playground</title><link href="https://al9000.com&#x2f;atproto&#x2f;lexicons/"/><id>urn:uuid:f26d58f2-bc5a-5ac7-98be-ecc2eee4c995</id>
-    <updated>2026-08-12T11:04:00-04:00</updated>
+    <updated>2026-08-12T10:04:00-05:00</updated>
     <summary><![CDATA[
 
 <p>A place to prototype lexicons
@@ -3240,7 +3612,7 @@ it.</p>
   
   <entry>
     <title>Week Notes #31 - 2026</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;31/"/><id>urn:uuid:76c807f3-5347-5d43-b66e-522c18f0a2b7</id>
-    <updated>2026-08-04T21:00:00-04:00</updated>
+    <updated>2026-08-04T20:00:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Tuesday - Aug. 4th</h2>
@@ -3384,7 +3756,7 @@ let it get too sideways.</p>
   
   <entry>
     <title>Better nom Error Messages with nom_locate</title><link href="https://al9000.com&#x2f;rust&#x2f;nom&#x2f;better-error-messages/"/><id>urn:uuid:7841fc1d-c96d-5c8b-b21a-b5328694c922</id>
-    <updated>2026-08-02T14:02:00-04:00</updated>
+    <updated>2026-08-02T13:02:00-05:00</updated>
     <summary><![CDATA[<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -3944,7 +4316,7 @@ me sooo much time. It almost feels like cheating.</p>
   
   <entry>
     <title>Week Notes #30 - 2026</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;30/"/><id>urn:uuid:ae90736d-d0a4-5826-9157-d88dcc9d8cf2</id>
-    <updated>2026-07-27T07:53:00-04:00</updated>
+    <updated>2026-07-27T06:53:00-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday, July 27th</h2>
@@ -4059,7 +4431,7 @@ on top of it.</p>
   
   <entry>
     <title>CSS Sticky Sidebar</title><link href="https://al9000.com&#x2f;css&#x2f;sticky-sidebar/"/><id>urn:uuid:651421b9-b836-514d-9fbc-00731124811a</id>
-    <updated>2026-07-26T08:09:00-04:00</updated>
+    <updated>2026-07-26T07:09:00-05:00</updated>
     <summary><![CDATA[
 
 <header class="default-wrapper xlarge-bottom-margin xlarge-bottom-padding small-font-size">
@@ -4291,7 +4663,7 @@ The extra styles look like this:</p>
   
   <entry>
     <title>A CSS Only Tabs Prototype (No JavaScript Required)</title><link href="https://al9000.com&#x2f;blog&#x2f;4019/"/><id>urn:uuid:9adfb68b-2e09-501b-b8be-1f1bdc470387</id>
-    <updated>2026-07-25T16:47:14-04:00</updated>
+    <updated>2026-07-25T15:47:14-05:00</updated>
     <summary><![CDATA[
 
 <div class="warning-block">
@@ -4524,7 +4896,7 @@ CSS will get nothing but more powerful.</p>
   
   <entry>
     <title>Adding Copy Buttons with Bitty</title><link href="https://al9000.com&#x2f;blog&#x2f;4018/"/><id>urn:uuid:e141c29b-dd23-546f-92dd-50a01f519fad</id>
-    <updated>2026-07-24T09:04:37-04:00</updated>
+    <updated>2026-07-24T08:04:37-05:00</updated>
     <summary><![CDATA[
 
 <h2>Hitting a Single</h2>
@@ -4667,7 +5039,7 @@ provides the same functionality.</p>
   
   <entry>
     <title>Week Notes #29 - 2026</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;29/"/><id>urn:uuid:e22111ac-a070-50cf-8782-8f9c75348c9a</id>
-    <updated>2026-07-22T16:44:29-04:00</updated>
+    <updated>2026-07-22T15:44:29-05:00</updated>
     <summary><![CDATA[
 
 <h2>Monday - June 20</h2>
@@ -4873,7 +5245,7 @@ a better one in the week go come.</p>
   
   <entry>
     <title>Background Texture Maker - Give your site a little grit</title><link href="https://al9000.com&#x2f;texture-maker/"/><id>urn:uuid:b936489f-8c7a-5916-8683-845d3512447b</id>
-    <updated>2026-01-03T10:36:00-05:00</updated>
+    <updated>2026-01-03T09:36:00-06:00</updated>
     <summary><![CDATA[
 
 <bitty-9 data-connect="/texture-maker/bit.js"></bitty-9>
@@ -4970,7 +5342,7 @@ for the reader.</p>
   
   <entry>
     <title>Blog Post base32 ID Cleanup</title><link href="https://al9000.com&#x2f;rust&#x2f;apps&#x2f;base32_timestamp_cleanup/"/><id>urn:uuid:877fdc9f-6054-5489-baa4-31c24d2410ca</id>
-    <updated>2026-07-20T13:27:00-04:00</updated>
+    <updated>2026-07-20T12:27:00-05:00</updated>
     <summary><![CDATA[
 
 <p>The IDs for posts on this site
@@ -5168,7 +5540,7 @@ the timestamps I use look like this:</li>
   
   <entry>
     <title>Three Dates in a Trench Coat</title><link href="https://al9000.com&#x2f;blog&#x2f;4011/"/><id>urn:uuid:d150c0c6-e077-5cc2-b623-974162ed10ca</id>
-    <updated>2026-07-19T11:21:48-04:00</updated>
+    <updated>2026-07-19T10:21:48-05:00</updated>
     <summary><![CDATA[<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -5405,7 +5777,7 @@ want to check it out.
   
   <entry>
     <title>Full Site Links</title><link href="https://al9000.com&#x2f;blog&#x2f;4010/"/><id>urn:uuid:64cff925-a7e1-529c-a279-d7bdd93c4c5d</id>
-    <updated>2026-07-17T17:26:40-04:00</updated>
+    <updated>2026-07-17T16:26:40-05:00</updated>
     <summary><![CDATA[
 
 <p>I'm doing something new with the structure of my
@@ -5437,7 +5809,7 @@ up in the chronological timeline.</p>
   
   <entry>
     <title>Week Notes #28 - 2026</title><link href="https://al9000.com&#x2f;weeknotes&#x2f;2026&#x2f;28/"/><id>urn:uuid:a8de8881-6dd0-5c0e-a832-7b81832ae62e</id>
-    <updated>2026-07-15T16:44:19-04:00</updated>
+    <updated>2026-07-15T15:44:19-05:00</updated>
     <summary><![CDATA[
 
 <h2>Intro</h2>
@@ -5485,7 +5857,7 @@ the new &quot;completed&quot; date.</p>
   
   <entry>
     <title>NeoDoc - Notes with Superpowers</title><link href="https://al9000.com&#x2f;neodoc/"/><id>urn:uuid:dd27b276-bd2f-526c-bb49-474af7001d30</id>
-    <updated>2026-07-13T08:41:29-04:00</updated>
+    <updated>2026-07-13T07:41:29-05:00</updated>
     <summary><![CDATA[
 
 <div class="warning">
@@ -5934,7 +6306,7 @@ something it can't handle.</p>
   
   <entry>
     <title>Stream Tools</title><link href="https://al9000.com&#x2f;stream-tools/"/><id>urn:uuid:d2f3e1bf-0d2d-5c6b-aeb1-3cd4b0a30f70</id>
-    <updated>2026-06-27T09:35:33-04:00</updated>
+    <updated>2026-06-27T08:35:33-05:00</updated>
     <summary><![CDATA[
 <h2>Overlays</h2>
 <ul>
@@ -5948,7 +6320,7 @@ something it can't handle.</p>
   
   <entry>
     <title>Pondering Standard.site and the Social Web</title><link href="https://al9000.com&#x2f;blog&#x2f;4009/"/><id>urn:uuid:df806503-6418-5055-8a9e-68d0a2164f63</id>
-    <updated>2026-06-25T09:01:49-04:00</updated>
+    <updated>2026-06-25T08:01:49-05:00</updated>
     <summary><![CDATA[
 
 <p>I've seen a bunch of references to Standard.site<sup class="footnoteLink" id="body-standard"><a href="#footnote-standard">standard</a></sup>.
@@ -6158,7 +6530,7 @@ own it.</p>
   
   <entry>
     <title>Konami</title><link href="https://al9000.com&#x2f;konami/"/><id>urn:uuid:0a1bbe0f-c170-523c-83a5-f17055a6dea6</id>
-    <updated>2026-06-23T19:29:25-04:00</updated>
+    <updated>2026-06-23T18:29:25-05:00</updated>
     <summary><![CDATA[
 
 <bitty-9 data-connect="/konami/bit.js"></bitty-9>
@@ -6203,7 +6575,7 @@ own it.</p>
   
   <entry>
     <title>Type Different: Changing the Keys on Your Keyboard</title><link href="https://al9000.com&#x2f;blog&#x2f;4007/"/><id>urn:uuid:27a75ddb-a9ad-545a-85ea-2173b5c8d1ef</id>
-    <updated>2026-06-21T12:22:00-04:00</updated>
+    <updated>2026-06-21T11:22:00-05:00</updated>
     <summary><![CDATA[
 <h2>Keyboard Basics</h2>
 <p>There's a few things to know about
@@ -6357,7 +6729,7 @@ that's a different thing entirely.</p>
   
   <entry>
     <title>RSS Powers: Activated</title><link href="https://al9000.com&#x2f;blog&#x2f;4006/"/><id>urn:uuid:8d5fe243-fe38-5376-bd36-0be074365e7a</id>
-    <updated>2026-06-21T07:56:00-04:00</updated>
+    <updated>2026-06-21T06:56:00-05:00</updated>
     <summary><![CDATA[
 
 <p>I started moving my site from <a href="https://www.alanwsmith.com/">alanwsmith.com</a>
@@ -6431,7 +6803,7 @@ jumping to new frameworks.</p>
   
   <entry>
     <title>Unoffice Hours</title><link href="https://al9000.com&#x2f;blog&#x2f;4005/"/><id>urn:uuid:7e428f52-3291-5942-ae85-fa5f42a79974</id>
-    <updated>2026-06-21T07:39:00-04:00</updated>
+    <updated>2026-06-21T06:39:00-05:00</updated>
     <summary><![CDATA[
 <p>This is a fun concept. Folks who set aside a little time
 each week to take calls with whoever about whatever.</p>
@@ -6459,7 +6831,7 @@ conversations by ear and see where they go.</p>
   
   <entry>
     <title>Project Ideas</title><link href="https://al9000.com&#x2f;ideas/"/><id>urn:uuid:4e0342ef-1f09-5d77-a346-d2314750e31a</id>
-    <updated>2026-06-20T19:42:00-04:00</updated>
+    <updated>2026-06-20T18:42:00-05:00</updated>
     <summary><![CDATA[
 
 <p><bitty-9 data-connect="/ideas/bit.js"></bitty-9></p>
@@ -7635,7 +8007,7 @@ conversations by ear and see where they go.</p>
   
   <entry>
     <title>The Name(s) of My New Band</title><link href="https://al9000.com&#x2f;band-names/"/><id>urn:uuid:4a6eb3d2-040d-5245-ba1f-28d310471349</id>
-    <updated>2026-06-20T19:42:00-04:00</updated>
+    <updated>2026-06-20T18:42:00-05:00</updated>
     <summary><![CDATA[
   <div class="text-align-center xxxlarge-block-margin xxxlarge-block-padding">
     <div data-r="latest random" class="xxlarge-font-size xxlarge-font-weight"></div>
@@ -7651,7 +8023,7 @@ conversations by ear and see where they go.</p>
   
   <entry>
     <title>DAE - Digital to Analog Enlarger</title><link href="https://al9000.com&#x2f;blog&#x2f;4003/"/><id>urn:uuid:52579b84-aacc-5de1-bc6d-346a9a0c4f0c</id>
-    <updated>2026-06-20T11:53:00-04:00</updated>
+    <updated>2026-06-20T10:53:00-05:00</updated>
     <summary><![CDATA[
 
 <p>The sonic foundation of computers is the DAC,
@@ -7694,7 +8066,7 @@ your digital images.</p>
   
   <entry>
     <title>Manic Scroll</title><link href="https://al9000.com&#x2f;manic-scroll/"/><id>urn:uuid:5ca74181-a524-5145-aa83-fa3340469a32</id>
-    <updated>2026-06-19T22:16:00-04:00</updated>
+    <updated>2026-06-19T21:16:00-05:00</updated>
     <summary><![CDATA[
 
 
@@ -8102,7 +8474,7 @@ p {
   
   <entry>
     <title>QR Alice</title><link href="https://al9000.com&#x2f;qr-alice/"/><id>urn:uuid:846d81d0-adb5-5682-b02d-db83541797f2</id>
-    <updated>2026-06-19T10:22:00-04:00</updated>
+    <updated>2026-06-19T09:22:00-05:00</updated>
     <summary><![CDATA[
 
 <style>
@@ -8195,7 +8567,7 @@ h1 {
   
   <entry>
     <title>QR Clock</title><link href="https://al9000.com&#x2f;qr-clock/"/><id>urn:uuid:5d7c9261-a3dc-5090-9610-fdd1d5d2c2c8</id>
-    <updated>2026-06-18T18:22:00-04:00</updated>
+    <updated>2026-06-18T17:22:00-05:00</updated>
     <summary><![CDATA[
 
 <style>
@@ -8257,7 +8629,7 @@ a {
   
   <entry>
     <title>Tabletop Simulator Art</title><link href="https://al9000.com&#x2f;tts/"/><id>urn:uuid:6e835f9a-cdc1-5f00-b38d-0d99f68cdd4c</id>
-    <updated>2026-06-16T12:22:00-04:00</updated>
+    <updated>2026-06-16T11:22:00-05:00</updated>
     <summary><![CDATA[
 
 <bitty-9 data-connect="/tts/bit.js"></bitty-9>
@@ -9003,7 +9375,7 @@ of the source images doesn't matter.</p>
   
   <entry>
     <title>Fingers to Keys</title><link href="https://al9000.com&#x2f;blog&#x2f;4002/"/><id>urn:uuid:c6e5dbea-f341-5bce-814a-e4f2fa05d9c0</id>
-    <updated>2026-04-27T17:08:00-04:00</updated>
+    <updated>2026-04-27T16:08:00-05:00</updated>
     <summary><![CDATA[
 
 <p>I need to write something.</p>
@@ -9103,7 +9475,7 @@ two years of major bipolar depression.</p>
   
   <entry>
     <title>The Good Place</title><link href="https://al9000.com&#x2f;blog&#x2f;4001/"/><id>urn:uuid:3c7aa75d-0a47-5b48-aa3d-a23752b4f87b</id>
-    <updated>2026-04-18T09:47:00-04:00</updated>
+    <updated>2026-04-18T08:47:00-05:00</updated>
     <summary><![CDATA[
 <p>I binged The Good Place over the past few days.
 All four seasons. It was all I did. I enjoyed it.
@@ -9215,7 +9587,7 @@ I'll have to link up &quot;The Clicky Sound&quot;.</p>
   
   <entry>
     <title>Watch a Folder and Run a Process when Things Change with watchexe </title><link href="https://al9000.com&#x2f;cli&#x2f;6/"/><id>urn:uuid:6a2cf360-7584-5250-afbb-f738e21699e4</id>
-    <updated>2026-04-13T20:25:00-04:00</updated>
+    <updated>2026-04-13T19:25:00-05:00</updated>
     <summary><![CDATA[
 <p>Use <a href="https://watchexec.github.io/">watchexec</a> to watch files
 in a directory and run a process when they change.</p>
@@ -9252,7 +9624,7 @@ necessary.</p>
   
   <entry>
     <title>Get the Stem of a File Name in bash</title><link href="https://al9000.com&#x2f;cli&#x2f;5/"/><id>urn:uuid:0b85cd79-b37d-5149-8ef3-2bd05f812b27</id>
-    <updated>2026-04-13T20:25:00-04:00</updated>
+    <updated>2026-04-13T19:25:00-05:00</updated>
     <summary><![CDATA[
 
 <div class="highlight-wrapper"><div class="title">bash</div><div class="code-block numbers copy-button"><pre><span class="line-marker" data-line="1"></span><span class="source shell bash"><span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell">!/bin/bash</span><span class="comment line number-sign shell">
@@ -9271,7 +9643,7 @@ necessary.</p>
   
   <entry>
     <title>Get the Name of the Current Directory in bash</title><link href="https://al9000.com&#x2f;cli&#x2f;4/"/><id>urn:uuid:3ad85773-00f7-5f98-9280-6ecd7695d412</id>
-    <updated>2026-04-13T18:47:00-04:00</updated>
+    <updated>2026-04-13T17:47:00-05:00</updated>
     <summary><![CDATA[
 
 <div class="highlight-wrapper"><div class="code-block numbers copy-button"><pre><span class="line-marker" data-line="1"></span><span class="source shell bash"><span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell">!/bin/bash</span><span class="comment line number-sign shell">
@@ -9287,7 +9659,7 @@ necessary.</p>
   
   <entry>
     <title>Doors</title><link href="https://al9000.com&#x2f;doors/"/><id>urn:uuid:a90d2ef7-7fd4-538d-a72e-c0adc7ae7056</id>
-    <updated>2026-04-12T14:33:00-04:00</updated>
+    <updated>2026-04-12T13:33:00-05:00</updated>
     <summary><![CDATA[
 
 
@@ -9304,7 +9676,7 @@ necessary.</p>
   
   <entry>
     <title>I&#x27;m Not Ready to Start This Blog</title><link href="https://al9000.com&#x2f;blog&#x2f;4000/"/><id>urn:uuid:e0ce2d30-42f0-5dc9-adc9-03b43263e767</id>
-    <updated>2026-04-12T11:48:00-04:00</updated>
+    <updated>2026-04-12T10:48:00-05:00</updated>
     <summary><![CDATA[
 
 <p>Fuck it. We'll do it live.</p>
@@ -9357,7 +9729,7 @@ coming soon.</p>
   
   <entry>
     <title>Use Keyword Args in a Function</title><link href="https://al9000.com&#x2f;rust&#x2f;minijinja&#x2f;use_keyword_args/"/><id>urn:uuid:cb735269-6df7-5b17-89c4-fd22d59f6b76</id>
-    <updated>2026-04-11T12:52:12-04:00</updated>
+    <updated>2026-04-11T11:52:12-05:00</updated>
     <summary><![CDATA[
 
 <h3>Rust</h3>
@@ -9436,7 +9808,7 @@ coming soon.</p>
   
   <entry>
     <title>Capture Errors from Command Line Tools</title><link href="https://al9000.com&#x2f;cli&#x2f;3/"/><id>urn:uuid:9dad72ec-81d6-5e80-b50a-1faf6f1229de</id>
-    <updated>2026-04-11T09:58:51-04:00</updated>
+    <updated>2026-04-11T08:58:51-05:00</updated>
     <summary><![CDATA[
 
 
@@ -9471,7 +9843,7 @@ and <code>STDERR</code>.</p>
   
   <entry>
     <title>Access Mac Keychain Access Passwords from a Rust App</title><link href="https://al9000.com&#x2f;rust&#x2f;misc&#x2f;access-mac-keychain-passwords/"/><id>urn:uuid:68d2b415-3fdb-5f86-910b-b1e4159c1a1c</id>
-    <updated>2026-04-10T13:57:22-04:00</updated>
+    <updated>2026-04-10T12:57:22-05:00</updated>
     <summary><![CDATA[
 <p>I use the built-in macOS Keychain Access app to store credentials
 for my various scripts and tools. I start off by creating
@@ -9561,7 +9933,7 @@ with a bunch of random characters.</p>
   
   <entry>
     <title>Create an HLS Encrypted Video with ffmpeg</title><link href="https://al9000.com&#x2f;ffmpeg&#x2f;create-an-hls-encrypted-video/"/><id>urn:uuid:d0d11ca2-07a9-5f41-8afd-0dfddca92611</id>
-    <updated>2026-04-06T23:27:15-04:00</updated>
+    <updated>2026-04-06T22:27:15-05:00</updated>
     <summary><![CDATA[<!DOCTYPE html>
 <html lang="en">
   <head>
@@ -9645,7 +10017,7 @@ with a bunch of random characters.</p>
   
   <entry>
     <title>A Media Source Extensions (MSE) Video Player</title><link href="https://al9000.com&#x2f;javascript&#x2f;media-source-video-player/"/><id>urn:uuid:81647956-49d4-5bc4-ae9e-5c7ba88e5cd4</id>
-    <updated>2026-04-06T19:30:12-04:00</updated>
+    <updated>2026-04-06T18:30:12-05:00</updated>
     <summary><![CDATA[
 
 <h2>Overview</h2>
@@ -9968,7 +10340,7 @@ causing issues than to write up the player script.</p>
   
   <entry>
     <title>Split a File into Multiple Collections of Bytes</title><link href="https://al9000.com&#x2f;rust&#x2f;misc&#x2f;split-a-file-into-collections-of-bytes/"/><id>urn:uuid:0f6b2f7f-50a2-5edc-8290-1a423ecc1b38</id>
-    <updated>2026-04-01T14:01:23-04:00</updated>
+    <updated>2026-04-01T13:01:23-05:00</updated>
     <summary><![CDATA[
 <p>This started as an idea for how to
 split up files so they don't get ingested
@@ -10049,7 +10421,7 @@ expect it to be difficult if I come back to it.</p>
   
   <entry>
     <title>Hello, World in Rust WASM</title><link href="https://al9000.com&#x2f;rust&#x2f;wasm&#x2f;hello-world/"/><id>urn:uuid:81dedf75-44bf-550c-bd72-be9dac79432a</id>
-    <updated>2026-04-01T11:40:00-04:00</updated>
+    <updated>2026-04-01T10:40:00-05:00</updated>
     <summary><![CDATA[
 
 <p>
@@ -10109,7 +10481,7 @@ expect it to be difficult if I come back to it.</p>
   
   <entry>
     <title>Scratchpad</title><link href="https://al9000.com&#x2f;scratchpad/"/><id>urn:uuid:3d657954-64c0-50dd-a360-7eadd25f6012</id>
-    <updated>2026-01-01T11:12:12-05:00</updated>
+    <updated>2026-01-01T10:12:12-06:00</updated>
     <summary><![CDATA[
 
 <ul>
@@ -10135,7 +10507,7 @@ expect it to be difficult if I come back to it.</p>
   
   <entry>
     <title>The Clicky Sound</title><link href="https://al9000.com&#x2f;posts&#x2f;the-clicky-sound/"/><id>urn:uuid:9a00181b-dd35-54eb-a82e-2f7c73a3eddd</id>
-    <updated>2020-09-09T00:00:00-04:00</updated>
+    <updated>2020-09-08T23:00:00-05:00</updated>
     <summary><![CDATA[
 <p>Okay.</p>
 <p>Just make the clicky sound.</p>

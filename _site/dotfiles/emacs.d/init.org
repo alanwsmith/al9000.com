@@ -605,6 +605,18 @@ is contained in the .el files I update myself.
                         indent-tabs-mode nil)))
 #+end_src
 
+** Set Rust spacing to two spaces
+
+*** Setup
+
+#+begin_src emacs-lisp
+  (add-hook 'rust-ts-mode-hook
+  	  (lambda ()
+  	    (setq-local rust-ts-indent-offset 2
+  			indent-tabs-mode nil
+  			tab-width 2)))
+#+end_src
+
 
 ** Show column number in modeline
 
