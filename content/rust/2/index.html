@@ -1,0 +1,40 @@
+== extends "templates.inc/pages/rust.html"
+
+== block toml
+title = "Hoist an Emum Up a Level in JSON with Serde"
+created = 2026-12-23T16:10:00-04:00
+status = "draft"
+== endblock
+
+== block main
+
+
+<p>This code produces this JSON:</p>
+
+[! filter highlight("json") !]
+[! include dir() + "/output.json" !]
+[! endfilter !]
+
+<p>Here's the code</p>
+
+[! filter highlight("rust") !]
+[! include dir() + "/src/main.rs" !]
+[! endfilter !]
+
+<p>And the cargo.toml file</p>
+
+[! filter highlight("toml") !]
+[! include dir() + "/Cargo.toml" !]
+[! endfilter !]
+
+<p>
+Without the `#[serde(flatten)]` and 
+`#[serde(rename_all = "lowercase")]` lines, 
+the output would be:
+
+[! filter highlight("json") !]
+{"payload":{"Alfa":"output"}}
+[! endfilter !]
+
+
+== endblock 

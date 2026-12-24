@@ -473,6 +473,21 @@ always shown above and below the cursor point.
   (setopt scroll-margin 4)
 #+end_src
 
+** Clicking mouse goes to normal mode
+*** Setup
+
+#+begin_src emacs-lisp
+  (with-eval-after-load 'evil
+    (defun my/evil-mouse-click-normal-state (event)
+      "Leave Insert state, then move point to the mouse click."
+      (interactive "e")
+      (evil-normal-state)
+      (mouse-set-point event))
+    
+    (define-key evil-insert-state-map [mouse-1]
+  	      #'my/evil-mouse-click-normal-state))
+#+end_src
+
 ** Disable tooltips
 
 #+begin_src emacs-lisp
