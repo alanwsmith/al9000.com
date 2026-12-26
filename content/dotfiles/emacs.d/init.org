@@ -496,6 +496,13 @@ always shown above and below the cursor point.
 
 #+end_src
 
+** Disable lock files
+*** Setup
+
+#+begin_src emacs-lisp
+  (setq create-lockfiles nil)
+#+end_src
+
 ** Make ESC quit prompts
 
 #+begin_src emacs-lisp
@@ -988,7 +995,8 @@ Basis setup
     (add-to-list 'eglot-server-programs
                  '(rust-ts-mode . ("rust-analyzer")))
     (add-hook 'eglot-managed-mode-hook
-              (lambda () (eglot-inlay-hints-mode 1))))
+  	    (lambda () (eglot-inlay-hints-mode -1)))
+    )
 #+end_src
 
 Prevent eglot messages from showing up in the minibuffer
