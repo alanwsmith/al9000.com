@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>al9000.com</title>
   <link href="https://al9000.com/"/>
-  <updated>2026-12-30T11:43:22-05:00</updated>
+  <updated>2027-01-02T09:24:02-05:00</updated>
   <author>
     <name>alan w smith</name>
   </author>
@@ -27,8 +27,7 @@
 Though, not &quot;live&quot; live because the bot isn't alive.
 So real time anthropomorphic video is more accurate.</p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x_U7etyRWhM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<p>Second, this AI generated short of a perky wizard of oz
-riff.</p>
+<p>Second, this AI generated short of a perky Wizard of Oz riff.</p>
 <div>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Yyzl57WQIxA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
@@ -955,6 +954,8 @@ I am the captain of my soul.
 </blockquote>
 
 <h2>The Readings</h2>
+<h3>Jan. 2, 2027</h3>
+<p><youtube-player :video="bRS9hpuQSKo"></youtube-player></p>
 <h3>Dec. 20, 2026</h3>
 <p><youtube-player :video="3AQ9eSlgfb0"></youtube-player></p>
 <h3>Dec. 18, 2026</h3>
